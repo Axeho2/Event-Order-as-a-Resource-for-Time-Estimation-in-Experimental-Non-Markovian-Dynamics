@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper axis,xmin=0.53,xmax=2.47,ymin=0,ymax=120,
+  xtick={1,2},xticklabels={Basal,BIC},ytick={0,20,40,60,80,100},minor y tick num=1,
+  ylabel={Fraction (\%)},
+  ybar,bar width=4.3mm,
+  legend style={at={(0.045,0.985)},anchor=north west,fill=none,row sep=0.5pt},
+  legend image code/.code={\draw[#1,solid] (0mm,-0.65mm) rectangle (2.0mm,0.65mm);},
+]
+\addplot[draw=countcolor,fill=countcolor!20,line width=0.6pt,bar shift=-2.5mm,on layer=data,area legend] table[x=condition,y=events] {data/culture_high_rate.dat};
+\addlegendentry{Events}
+\addplot[draw=seqcolor,fill=seqcolor!20,line width=0.6pt,bar shift=2.5mm,on layer=data,area legend] table[x=condition,y=rate] {data/culture_high_rate.dat};
+\addlegendentry{Recurrence}
+\end{axis}
+\EndPanel
+\end{tikzpicture}

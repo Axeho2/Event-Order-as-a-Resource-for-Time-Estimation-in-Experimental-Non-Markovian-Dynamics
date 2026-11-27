@@ -1,0 +1,72 @@
+% Shared style copied from the companion PRL barrier_advantage.tex (Fig. 2d).
+% PRL style retained; tick-label offsets increased for the PRE panels.
+\definecolor{countcolor}{RGB}{50,50,255}
+\definecolor{seqcolor}{RGB}{150,0,0}
+\definecolor{fullcolor}{RGB}{60,120,110}
+\def\DashGap{1.50pt}
+\def\ErrorCapSize{1.15pt}
+\pgfdeclarelayer{reference}
+\pgfdeclarelayer{data}
+\pgfplotsset{
+  layers/panel/.define layer set={
+    axis background,axis grid,pre main,reference,main,data,
+    axis ticks,axis lines,axis tick labels,axis descriptions,axis foreground
+  }{/pgfplots/layers/standard},
+  curve/.style={line width=0.9pt,on layer=data},
+  mc error/.style={error bars/y dir=both,error bars/y explicit,
+    error bars/error mark=-,
+    error bars/error mark options={rotate=90,mark size=\ErrorCapSize,
+      solid,line width=0.35pt,line cap=butt},
+    error bars/error bar style={solid,line width=0.35pt,line cap=butt}},
+  N curve/.style={curve,countcolor,mark=*,mark size=0.85pt,
+    dash pattern=on 4.5pt off \DashGap on 0.01pt off \DashGap,
+    line cap=round,
+    mark options={fill=white,draw=countcolor,line width=0.4pt}},
+  S curve/.style={curve,seqcolor,mark=square*,mark size=0.88pt,
+    dash pattern=on 2.4pt off \DashGap,
+    mark options={fill=white,draw=seqcolor,line width=0.4pt}},
+  X curve/.style={curve,fullcolor,mark=diamond*,mark size=1.12pt,solid,
+    mark options={fill=white,draw=fullcolor,line width=0.4pt}},
+  paper axis/.style={
+    scale only axis,width=32mm,height=39mm,
+    enlarge x limits=false,enlarge y limits=false,
+    label style={font=\fontsize{6.4}{7.0}\selectfont,inner sep=0.2pt},
+    tick label style={font=\fontsize{5.4}{5.9}\selectfont,inner sep=0.35pt},
+    xticklabel style={yshift=-0.65mm},
+    yticklabel style={xshift=-0.45mm},
+    xlabel style={yshift=-0.55mm},ylabel style={xshift=0.45mm},
+    minor x tick num=0,
+    grid=both,
+    major grid style={line width=0.13pt,draw=black!8},
+    minor grid style={line width=0.10pt,draw=black!3},
+    tick align=inside,tick style={black,line width=0.22pt},
+    major tick length=0.90pt,minor tick length=0.45pt,
+    axis line style={black,line width=0.34pt},line cap=round,line join=round,
+    axis on top=false,set layers=panel,
+    clip=true,clip mode=individual,clip marker paths=true,mark layer=like plot,
+    legend style={font=\fontsize{5.6}{6.1}\selectfont,
+      draw=none,fill=white,fill opacity=0.75,text opacity=1,
+      at={(0.06,0.08)},anchor=south west,
+      cells={anchor=west},row sep=2pt,column sep=1pt,
+      inner sep=1.0pt,outer sep=0pt},
+    legend image code/.code={%
+      \draw[mark repeat=2,mark phase=2,#1]
+      plot coordinates {(0mm,0mm) (1.5mm,0mm) (3mm,0mm)};},
+    table/col sep=tab,
+  },
+  retina tau/.style={log basis x=2,xmin=0.46,xmax=17.4,
+    xtick={0.5,1,2,4,8,16},xticklabels={0.5,1,2,4,8,16},
+    xlabel={$\tau$ (s)}},
+  culture tau/.style={log basis x=2,xmin=0.046,xmax=1.74,
+    xtick={0.05,0.1,0.2,0.4,0.8,1.6},xticklabels={0.05,0.1,0.2,0.4,0.8,1.6},
+    xlabel={$\tau$ (s)}},
+  unity/.style={black!55,line width=0.4pt,densely dotted,mark=none,on layer=reference},
+  individual/.style={seqcolor!25,line width=0.28pt,mark=none,on layer=main},
+}
+% Identical final panel width and bounding-box margin to PRL Fig. 2(d).
+\newcommand{\EndPanel}{%
+  \path ($(current bounding box.south west)+(-0.15mm,-0.15mm)$)
+  rectangle ($(current bounding box.north east)+(0.15mm,0.15mm)$);%
+}
+\newcommand{\Panel}[1]{\resizebox{41mm}{!}{\input{#1}}}
+\newcommand{\PanelLabel}[2]{\makebox[41mm][l]{\fontsize{7.5}{8.2}\selectfont\textbf{(#1)}\hspace{0.8mm}#2}}
