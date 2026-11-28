@@ -1,6 +1,6 @@
 # Event Order as a Resource for Time Estimation in Experimental Non-Markovian Dynamics
 
-The codes and data in this repository accompany the paper of the same title [[J. Zheng, Z. Lu, *Phys. Rev. E*](DOI_URL), arXiv: [ARXIV_ID](ARXIV_URL)].
+The codes and data in this repository accompany the paper of the same title.
 
 This work is supported by the U.S. National Science Foundation under Grant No. DMR-2145256 and the Alfred P. Sloan Foundation Matter-to-Life Theory Award under Grant No. G-2025-25194.
 
