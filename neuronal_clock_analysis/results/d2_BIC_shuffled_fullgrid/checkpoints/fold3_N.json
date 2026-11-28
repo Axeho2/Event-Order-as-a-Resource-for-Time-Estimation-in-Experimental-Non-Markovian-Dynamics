@@ -1,0 +1,74 @@
+{
+  "signature": "98800380b30672212645e599002161ca227bcf5de8ac8cb537ffa64d592b3edc",
+  "policy": {
+    "version": 2,
+    "control": "shuffled",
+    "reference_run": "d2_BIC_main",
+    "fold": 3,
+    "model": "N",
+    "source_sha256": "6a52a734aa00d655df85f0e758d8700021e85a7dd83484dcfe911826e2512ac3",
+    "window_hash": "d99484990818da83b2cb80159a0a1f88b456d2addad309d1213cd12848950982",
+    "tie_seed": 20261126,
+    "shuffle": true,
+    "feature_names_hash": "3324586f3d334bcb5fe2517828235d96a7c92f6cd78f64d4dade44cfe11ad655",
+    "candidate_grid": [
+      0.003,
+      0.03,
+      0.3,
+      3.0,
+      30.0,
+      300.0,
+      3000.0
+    ],
+    "shuffled_dense_limit": 6000
+  },
+  "saved_model_sha256": "6a52a734aa00d655df85f0e758d8700021e85a7dd83484dcfe911826e2512ac3",
+  "selections": [
+    {
+      "record": "BIC_recordings/d2_BIC.mat",
+      "label": "d2_BIC_shuffled_fullgrid",
+      "fold": 3,
+      "model": "N",
+      "ridge": 0.3,
+      "validation_mse": null,
+      "fit_seconds": 0.0,
+      "selection_rule": "reuse identical main fitted model"
+    }
+  ],
+  "diagnostics": {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "fold": 3,
+    "validation_fold": 4,
+    "tie_seed": 20261126,
+    "shuffle": false,
+    "guard_seconds": 9.0,
+    "nominal_durations": [
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.6
+    ],
+    "log_counts": false,
+    "features_version": 1,
+    "cg_relative_residual_max": 9.885219213666803e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.17453097233116138,
+      1.0048232247358655,
+      6.086552533731582,
+      108.31336765497736,
+      1653.2048201973603
+    ],
+    "constraint_max_abs_error": 3.1086244689504383e-15,
+    "nfeatures_total": 4934,
+    "nfeatures_active": 4888,
+    "ridge": 0.3,
+    "ntrain": 10992,
+    "model": "N",
+    "control": "shuffled",
+    "reused_main_model": true,
+    "selected_validation_mse": null
+  }
+}

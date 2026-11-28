@@ -1,0 +1,412 @@
+[
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 0,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 0,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": 0.006413928971462501,
+    "validation_metrics": [
+      {
+        "duration_index": 0,
+        "tau": 0.04998575904300769,
+        "mean": 0.0495241976125757,
+        "var": 0.0002268294004862091,
+        "mse": 0.00022685341493986635,
+        "relative_bias": -0.009233858588300503,
+        "negative_fraction": 0.004166666666666667,
+        "n": 1200
+      },
+      {
+        "duration_index": 1,
+        "tau": 0.09997151808601538,
+        "mean": 0.10050977483441935,
+        "var": 0.0005165923271453889,
+        "mse": 0.0005164515538666368,
+        "relative_bias": 0.0053841009790494,
+        "negative_fraction": 0.0008333333333333334,
+        "n": 1200
+      },
+      {
+        "duration_index": 2,
+        "tau": 0.19994303617203077,
+        "mean": 0.20132066334436546,
+        "var": 0.001307999585082799,
+        "mse": 0.0013079596645456683,
+        "relative_bias": 0.006890098293542923,
+        "negative_fraction": 0.0,
+        "n": 675
+      },
+      {
+        "duration_index": 3,
+        "tau": 0.4000284819139846,
+        "mean": 0.40094699973569564,
+        "var": 0.0036190615781492665,
+        "mse": 0.0036091661980100285,
+        "relative_bias": 0.0022961310587592543,
+        "negative_fraction": 0.0,
+        "n": 337
+      },
+      {
+        "duration_index": 4,
+        "tau": 0.8000569638279692,
+        "mean": 0.8027787717425441,
+        "var": 0.008771626575390445,
+        "mse": 0.008726822750765537,
+        "relative_bias": 0.0034020176532831847,
+        "negative_fraction": 0.0,
+        "n": 168
+      },
+      {
+        "duration_index": 5,
+        "tau": 1.5999715180860155,
+        "mean": 1.6200141506436823,
+        "var": 0.023980090393393636,
+        "mse": 0.02409632024664727,
+        "relative_bias": 0.012526868341783404,
+        "negative_fraction": 0.0,
+        "n": 84
+      }
+    ],
+    "fit_seconds": 10.700329665000027,
+    "selection_rule": "fixed main selected ridge; not retuned"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 1,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 1,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": 0.006587924086532697,
+    "validation_metrics": [
+      {
+        "duration_index": 0,
+        "tau": 0.04998575904300769,
+        "mean": 0.05263102031702091,
+        "var": 0.001146140124511963,
+        "mse": 0.0011521824149493297,
+        "relative_bias": 0.0529202981940764,
+        "negative_fraction": 0.0025,
+        "n": 1200
+      },
+      {
+        "duration_index": 1,
+        "tau": 0.09997151808601538,
+        "mean": 0.10333263538925472,
+        "var": 0.0013039246821539988,
+        "mse": 0.0013141351877783384,
+        "relative_bias": 0.033620748865166084,
+        "negative_fraction": 0.0025,
+        "n": 1200
+      },
+      {
+        "duration_index": 2,
+        "tau": 0.19994303617203077,
+        "mean": 0.2035288299932174,
+        "var": 0.0012701992658239135,
+        "mse": 0.0012811754064618642,
+        "relative_bias": 0.01793407707433925,
+        "negative_fraction": 0.0,
+        "n": 675
+      },
+      {
+        "duration_index": 3,
+        "tau": 0.4000284819139846,
+        "mean": 0.40289036792879657,
+        "var": 0.003777678165034929,
+        "mse": 0.003774658829104018,
+        "relative_bias": 0.007154205623356891,
+        "negative_fraction": 0.0,
+        "n": 337
+      },
+      {
+        "duration_index": 4,
+        "tau": 0.8000569638279692,
+        "mean": 0.8076276572096679,
+        "var": 0.010692619503255521,
+        "mse": 0.010686288356872983,
+        "relative_bias": 0.009462692938107642,
+        "negative_fraction": 0.0,
+        "n": 168
+      },
+      {
+        "duration_index": 5,
+        "tau": 1.5999715180860155,
+        "mean": 1.6113757349750621,
+        "var": 0.021444337898058885,
+        "mse": 0.021319104324029652,
+        "relative_bias": 0.007127762438352114,
+        "negative_fraction": 0.0,
+        "n": 84
+      }
+    ],
+    "fit_seconds": 11.533487210999738,
+    "selection_rule": "fixed main selected ridge; not retuned"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 2,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 2,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": 0.007010920273724614,
+    "validation_metrics": [
+      {
+        "duration_index": 0,
+        "tau": 0.04998575904300769,
+        "mean": 0.05260295060616374,
+        "var": 0.00024267437228941147,
+        "mse": 0.00024932183532409206,
+        "relative_bias": 0.05235874403556062,
+        "negative_fraction": 0.0008333333333333334,
+        "n": 1200
+      },
+      {
+        "duration_index": 1,
+        "tau": 0.09997151808601538,
+        "mean": 0.1063145754227092,
+        "var": 0.0005758106366031665,
+        "mse": 0.0006155651707825823,
+        "relative_bias": 0.06344864475536172,
+        "negative_fraction": 0.0016666666666666668,
+        "n": 1200
+      },
+      {
+        "duration_index": 2,
+        "tau": 0.19994303617203077,
+        "mean": 0.21141507297942477,
+        "var": 0.0013907017701831664,
+        "mse": 0.0015202490997745796,
+        "relative_bias": 0.057376525969744074,
+        "negative_fraction": 0.0,
+        "n": 675
+      },
+      {
+        "duration_index": 3,
+        "tau": 0.4000284819139846,
+        "mean": 0.4214158885869915,
+        "var": 0.002958752628168889,
+        "mse": 0.003407394110976245,
+        "relative_bias": 0.05346470973935724,
+        "negative_fraction": 0.0,
+        "n": 337
+      },
+      {
+        "duration_index": 4,
+        "tau": 0.8000569638279692,
+        "mean": 0.8463946770510857,
+        "var": 0.007426299542849096,
+        "mse": 0.009529279045651356,
+        "relative_bias": 0.0579180174889149,
+        "negative_fraction": 0.0,
+        "n": 168
+      },
+      {
+        "duration_index": 5,
+        "tau": 1.5999715180860155,
+        "mean": 1.6772195112155086,
+        "var": 0.021026778731729964,
+        "mse": 0.02674371237983883,
+        "relative_bias": 0.048280855162910585,
+        "negative_fraction": 0.0,
+        "n": 84
+      }
+    ],
+    "fit_seconds": 11.48402562999945,
+    "selection_rule": "fixed main selected ridge; not retuned"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 3,
+    "model": "N",
+    "ridge": 0.3,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 3,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": 0.008807808467103431,
+    "validation_metrics": [
+      {
+        "duration_index": 0,
+        "tau": 0.04998575904300769,
+        "mean": 0.05093766004422724,
+        "var": 0.00032372051040741387,
+        "mse": 0.0003243568588315305,
+        "relative_bias": 0.019043443961719975,
+        "negative_fraction": 0.004166666666666667,
+        "n": 1200
+      },
+      {
+        "duration_index": 1,
+        "tau": 0.09997151808601538,
+        "mean": 0.09942768919805137,
+        "var": 0.0006442213259640014,
+        "mse": 0.0006439802247184155,
+        "relative_bias": -0.005439838249691409,
+        "negative_fraction": 0.0025,
+        "n": 1200
+      },
+      {
+        "duration_index": 2,
+        "tau": 0.19994303617203077,
+        "mean": 0.19636438596891362,
+        "var": 0.0016241802903415054,
+        "mse": 0.0016345808345950472,
+        "relative_bias": -0.017898348807897868,
+        "negative_fraction": 0.0014814814814814814,
+        "n": 675
+      },
+      {
+        "duration_index": 3,
+        "tau": 0.4000284819139846,
+        "mean": 0.3889483779479667,
+        "var": 0.004185940154745529,
+        "mse": 0.004296287671240488,
+        "relative_bias": -0.027698287664427723,
+        "negative_fraction": 0.0,
+        "n": 337
+      },
+      {
+        "duration_index": 4,
+        "tau": 0.8000569638279692,
+        "mean": 0.7788890345151177,
+        "var": 0.012937171672719272,
+        "mse": 0.013308245929870772,
+        "relative_bias": -0.026458027702891296,
+        "negative_fraction": 0.0,
+        "n": 168
+      },
+      {
+        "duration_index": 5,
+        "tau": 1.5999715180860155,
+        "mean": 1.5607611632326392,
+        "var": 0.0314766696129335,
+        "mse": 0.03263939928336433,
+        "relative_bias": -0.024506908035639263,
+        "negative_fraction": 0.0,
+        "n": 84
+      }
+    ],
+    "fit_seconds": 11.373315305000688,
+    "selection_rule": "fixed main selected ridge; not retuned"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 4,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "label": "d2_BIC_tie2",
+    "fold": 4,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": 0.006641046295471471,
+    "validation_metrics": [
+      {
+        "duration_index": 0,
+        "tau": 0.04998575904300769,
+        "mean": 0.04989003274453192,
+        "var": 0.00020758303200707842,
+        "mse": 0.00020741920967129237,
+        "relative_bias": -0.0019150714185095508,
+        "negative_fraction": 0.004166666666666667,
+        "n": 1200
+      },
+      {
+        "duration_index": 1,
+        "tau": 0.09997151808601538,
+        "mean": 0.09877082515576742,
+        "var": 0.000449599188790119,
+        "mse": 0.000450666186312208,
+        "relative_bias": -0.012010350080058685,
+        "negative_fraction": 0.0016666666666666668,
+        "n": 1200
+      },
+      {
+        "duration_index": 2,
+        "tau": 0.19994303617203077,
+        "mean": 0.19621740641428848,
+        "var": 0.0013355107375991337,
+        "mse": 0.0013474125202648359,
+        "relative_bias": -0.018633455953608546,
+        "negative_fraction": 0.0014814814814814814,
+        "n": 675
+      },
+      {
+        "duration_index": 3,
+        "tau": 0.4000284819139846,
+        "mean": 0.3934798032825679,
+        "var": 0.0034193176480519717,
+        "mse": 0.0034520564967002528,
+        "relative_bias": -0.01637053091840801,
+        "negative_fraction": 0.0,
+        "n": 337
+      },
+      {
+        "duration_index": 4,
+        "tau": 0.8000569638279692,
+        "mean": 0.7858871616514569,
+        "var": 0.009169780677797302,
+        "mse": 0.009315981943674764,
+        "relative_bias": -0.01771099161329115,
+        "negative_fraction": 0.0,
+        "n": 168
+      },
+      {
+        "duration_index": 5,
+        "tau": 1.5999715180860155,
+        "mean": 1.57854543686249,
+        "var": 0.024910214633820524,
+        "mse": 0.025072741416205475,
+        "relative_bias": -0.013391539150119702,
+        "negative_fraction": 0.0,
+        "n": 84
+      }
+    ],
+    "fit_seconds": 11.609329548999995,
+    "selection_rule": "fixed main selected ridge; not retuned"
+  }
+]

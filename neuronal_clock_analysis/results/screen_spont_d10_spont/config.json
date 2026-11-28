@@ -1,0 +1,43 @@
+{
+  "record": "SPONT_recordings/d10_spont.mat",
+  "label": "screen_spont_d10_spont",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tie_seed": 20261126,
+  "shuffle": false,
+  "guard_seconds": 9.0,
+  "cap_per_block_per_duration": 1200,
+  "delta": 0.2,
+  "ridges": [
+    0.003,
+    0.03,
+    0.3,
+    3.0,
+    30.0,
+    300.0,
+    3000.0
+  ],
+  "log_counts": false,
+  "nominal_durations": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.6
+  ],
+  "nwindows_total": 42690,
+  "n_count_features": 4934,
+  "n_additional_order_features": 512,
+  "elapsed_seconds": 1.535054291999586,
+  "objective": "equal-duration-weight mean absolute variance plus standardized coefficient ridge; exact empirical mean calibration",
+  "selection": "minimum equal-duration-weight absolute MSE on a disjoint validation temporal block",
+  "versions": {
+    "numpy": "2.3.5"
+  }
+}

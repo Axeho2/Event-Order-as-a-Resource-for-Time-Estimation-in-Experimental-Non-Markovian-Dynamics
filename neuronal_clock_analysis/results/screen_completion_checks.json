@@ -1,0 +1,158 @@
+{
+  "n_records": 20,
+  "n_comparisons": 120,
+  "n_metric_rows": 240,
+  "n_models": 200,
+  "all_records_have_five_complete_folds": true,
+  "max_calibration_constraint_error": 8.126832540256146e-14,
+  "J_ratio_at_04_median": 0.989385663934552,
+  "J_ratio_at_04_min": 0.5659987604349751,
+  "J_ratio_at_04_max": 1.1970593495138495,
+  "record_checks": [
+    {
+      "record": "APV_recordings/d1_APV.mat",
+      "label": "screen_apv_d1_APV",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 5.218048215738236e-15
+    },
+    {
+      "record": "APV_recordings/d1_basal.mat",
+      "label": "screen_apv_d1_basal",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 1.6209256159527285e-14
+    },
+    {
+      "record": "APV_recordings/d2_APV.mat",
+      "label": "screen_apv_d2_APV",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 1.9539925233402755e-14
+    },
+    {
+      "record": "APV_recordings/d2_basal.mat",
+      "label": "screen_apv_d2_basal",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 5.329070518200751e-15
+    },
+    {
+      "record": "BIC_recordings/d3_BIC.mat",
+      "label": "screen_bic_d3_BIC",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 7.549516567451064e-15
+    },
+    {
+      "record": "BIC_recordings/d3_basal.mat",
+      "label": "screen_bic_d3_basal",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 1.1102230246251565e-14
+    },
+    {
+      "record": "BIC_recordings/d4_BIC.mat",
+      "label": "screen_bic_d4_BIC",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 5.551115123125783e-15
+    },
+    {
+      "record": "BIC_recordings/d4_basal.mat",
+      "label": "screen_bic_d4_basal",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 7.327471962526033e-15
+    },
+    {
+      "record": "SPONT_recordings/d10_spont.mat",
+      "label": "screen_spont_d10_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 6.8833827526759706e-15
+    },
+    {
+      "record": "SPONT_recordings/d11_spont.mat",
+      "label": "screen_spont_d11_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 8.43769498715119e-15
+    },
+    {
+      "record": "SPONT_recordings/d15_spont.mat",
+      "label": "screen_spont_d15_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 5.329070518200751e-15
+    },
+    {
+      "record": "SPONT_recordings/d1_spont.mat",
+      "label": "screen_spont_d1_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 4.440892098500626e-15
+    },
+    {
+      "record": "SPONT_recordings/d2_spont.mat",
+      "label": "screen_spont_d2_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 7.327471962526033e-15
+    },
+    {
+      "record": "SPONT_recordings/d3_spont.mat",
+      "label": "screen_spont_d3_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 8.126832540256146e-14
+    },
+    {
+      "record": "SPONT_recordings/d4_spont.mat",
+      "label": "screen_spont_d4_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 1.176836406102666e-14
+    },
+    {
+      "record": "SPONT_recordings/d5_spont.mat",
+      "label": "screen_spont_d5_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 1.0436096431476471e-14
+    },
+    {
+      "record": "SPONT_recordings/d6_spont.mat",
+      "label": "screen_spont_d6_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 1.1102230246251565e-14
+    },
+    {
+      "record": "SPONT_recordings/d7_spont.mat",
+      "label": "screen_spont_d7_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 6.217248937900877e-15
+    },
+    {
+      "record": "SPONT_recordings/d8_spont.mat",
+      "label": "screen_spont_d8_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 9.547918011776346e-15
+    },
+    {
+      "record": "SPONT_recordings/d9_spont.mat",
+      "label": "screen_spont_d9_spont",
+      "n_models": 10,
+      "n_diagnostic_rows": 10,
+      "maximum_constraint_error": 7.105427357601002e-15
+    }
+  ],
+  "within_record_CI_note": "500 paired30second-blockbootstrap draws; exploratorypointwise95percentintervals with fixed fittedmodels; no biologicalreplicate ormultiplecomparison interpretation.",
+  "recovered_attempts": [
+    "screen_spont_d5_spont",
+    "screen_spont_d6_spont"
+  ]
+}

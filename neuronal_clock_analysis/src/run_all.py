@@ -4,7 +4,7 @@
 Data: Lonardoni et al. (2017), doi:10.1371/journal.pcbi.1005672;
 Dryad dataset doi:10.5061/dryad.5k67r. The raw MAT files are unmodified.
 The two BIC d1 files lack time calibration; SPONT d12-d14 duplicate portions
-of d9-d11. Those five unused source files are not included.
+of d9-d11. These five source files are retained for the exclusion audit but are not fitted.
 Install: python -m pip install numpy==2.3.5 scipy==1.17.0 pandas==2.2.3 threadpoolctl==3.6.0
 """
 from pathlib import Path

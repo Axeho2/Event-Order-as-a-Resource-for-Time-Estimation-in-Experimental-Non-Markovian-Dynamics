@@ -1,0 +1,220 @@
+{
+  "record_id": "WT_Dorsal_2008-10-11-3",
+  "filename": "Stafford2009_WT_37C_Dorsal_2008-10-11-3.h5",
+  "genotype": "WT",
+  "region": "Dorsal",
+  "date": "2008-10-11",
+  "session_on_date": 3,
+  "genotype_date_group": "WT_2008-10-11",
+  "biological_replication_unit": "unknown; file is recording unit, not proven independent animal/retina",
+  "temperature_C": 37,
+  "age_postnatal_days": 6.0,
+  "units": 434,
+  "spikes": 820512,
+  "record_start": 0.1249,
+  "record_stop": 5399.44375,
+  "duration": 5399.31885,
+  "summary_duration": 5400.0,
+  "sampling_frequency": 20000,
+  "sampling_resolution": 5e-05,
+  "sample_grid_max_error_samples": 1.4901161193847656e-08,
+  "total_rate_Hz": 151.96583546830172,
+  "min_unit_rate_Hz": 0.02333627694537803,
+  "median_unit_rate_Hz": 0.3297638182638538,
+  "max_unit_rate_Hz": 1.1138442027738369,
+  "unique_positions": 217,
+  "genotype_source": "filename; absent from HDF5 meta",
+  "boundary_source": "author-reader observable spike-range convention; acquisition boundaries unknown",
+  "sha256": "a8e5788ea56160732114189ca264e18723e77714e8f3400d6002892096f6762b",
+  "git_blob_sha1": "17e7f21f9c520333627df10c1fbe41d967460ee8",
+  "hdf5_keys": [
+    "array",
+    "epos",
+    "meta/age",
+    "meta/key",
+    "meta/species",
+    "names",
+    "sCount",
+    "spikes",
+    "summary/N",
+    "summary/duration",
+    "summary/frate",
+    "summary/totalspikes"
+  ],
+  "hdf5_meta": {
+    "age": [
+      6.0
+    ],
+    "key": [
+      "Stafford2009"
+    ],
+    "species": [
+      "mouse"
+    ]
+  },
+  "summary_duration_equals_ceil_spike_span": true,
+  "rounded_summary_rate_max_difference_Hz": 0.00014020277383686164,
+  "same_unit_isi_ms_quantiles": {
+    "0": 0.3,
+    "0.01": 3.0,
+    "0.1": 17.05,
+    "0.25": 41.4,
+    "0.5": 89.6,
+    "0.75": 207.45,
+    "0.9": 560.55,
+    "0.99": 65449.3615,
+    "1": 878317.75
+  },
+  "same_unit_isi_lt_0p5ms_fraction": 0.0004170335016913025,
+  "same_unit_isi_lt_1ms_fraction": 0.0004170335016913025,
+  "same_unit_isi_lt_2ms_fraction": 0.0033496813717719533,
+  "same_unit_isi_lt_3ms_fraction": 0.009745414460575702,
+  "zero_same_unit_isis": 0,
+  "duplicate_complete_unit_trains": [],
+  "tied_sample_groups": 18280,
+  "events_in_tied_samples": 37096,
+  "events_in_tied_samples_fraction": 0.04521079521079521,
+  "max_events_in_one_sample": 4,
+  "rates_by_window": {
+    "1": {
+      "bin_width_s": 1,
+      "complete_bins": 5399,
+      "rate_quantiles_Hz": {
+        "0": 0.0,
+        "0.01": 0.0,
+        "0.1": 0.0,
+        "0.25": 1.0,
+        "0.5": 17.0,
+        "0.75": 219.0,
+        "0.9": 499.0,
+        "0.99": 1033.079999999998,
+        "1": 1510.0
+      },
+      "zero_bin_fraction": 0.1594739766623449,
+      "count_Fano": 388.1128731328655,
+      "quarter_mean_rates_Hz": [
+        106.49481481481482,
+        139.72592592592594,
+        168.6562962962963,
+        193.05040770941437
+      ],
+      "last_first_quarter_rate_ratio": 1.8127681431730942
+    },
+    "10": {
+      "bin_width_s": 10,
+      "complete_bins": 539,
+      "rate_quantiles_Hz": {
+        "0": 0.3,
+        "0.01": 0.3,
+        "0.1": 1.1,
+        "0.25": 4.05,
+        "0.5": 73.8,
+        "0.75": 235.9,
+        "0.9": 416.84,
+        "0.99": 775.96,
+        "1": 928.7
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 2273.8625359655175,
+      "quarter_mean_rates_Hz": [
+        106.49481481481482,
+        139.72592592592594,
+        168.65629629629632,
+        194.28805970149253
+      ],
+      "last_first_quarter_rate_ratio": 1.8243898544670227
+    },
+    "30": {
+      "bin_width_s": 30,
+      "complete_bins": 179,
+      "rate_quantiles_Hz": {
+        "0": 0.4,
+        "0.01": 0.9153333333333333,
+        "0.1": 23.713333333333335,
+        "0.25": 69.05,
+        "0.5": 146.56666666666666,
+        "0.75": 221.5,
+        "0.9": 295.7200000000001,
+        "0.99": 393.5,
+        "1": 402.26666666666665
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 2009.6284330372023,
+      "quarter_mean_rates_Hz": [
+        106.49481481481483,
+        139.72592592592594,
+        168.65629629629632,
+        194.1030303030303
+      ],
+      "last_first_quarter_rate_ratio": 1.8226524046317043
+    },
+    "60": {
+      "bin_width_s": 60,
+      "complete_bins": 89,
+      "rate_quantiles_Hz": {
+        "0": 6.383333333333334,
+        "0.01": 62.55666666666667,
+        "0.1": 100.15666666666668,
+        "0.25": 122.25,
+        "0.5": 152.58333333333334,
+        "0.75": 182.53333333333333,
+        "0.9": 205.29,
+        "0.99": 236.3466666666667,
+        "1": 242.06666666666666
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 711.2960275944434,
+      "quarter_mean_rates_Hz": [
+        107.6659420289855,
+        139.25681818181818,
+        171.94015151515148,
+        189.8439393939394
+      ],
+      "last_first_quarter_rate_ratio": 1.763268270506844
+    },
+    "120": {
+      "bin_width_s": 120,
+      "complete_bins": 44,
+      "rate_quantiles_Hz": {
+        "0": 58.74166666666667,
+        "0.01": 71.3765,
+        "0.1": 105.2175,
+        "0.25": 115.55833333333334,
+        "0.5": 150.3625,
+        "0.75": 181.23958333333331,
+        "0.9": 202.9766666666667,
+        "0.99": 217.57341666666667,
+        "1": 223.425
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 1192.6512432283969,
+      "quarter_mean_rates_Hz": [
+        106.09696969696971,
+        138.9780303030303,
+        171.55757575757576,
+        188.1810606060606
+      ],
+      "last_first_quarter_rate_ratio": 1.7736704558437106
+    }
+  },
+  "five_temporal_block_spikes": [
+    106993,
+    145815,
+    164413,
+    194971,
+    208320
+  ],
+  "five_temporal_block_rates_Hz": [
+    99.08009044511236,
+    135.0309215392975,
+    152.25346434208086,
+    180.5514782665595,
+    192.91322274845837
+  ],
+  "adjacent_temporal_blocks_unit_fraction_JS_divergence_nats": [
+    0.011969584782596895,
+    0.006430011626905846,
+    0.008937132396911929,
+    0.0069796329496144335
+  ]
+}

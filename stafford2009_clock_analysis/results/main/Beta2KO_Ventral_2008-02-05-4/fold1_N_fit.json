@@ -1,0 +1,506 @@
+{
+  "selection": [
+    {
+      "fold": 1,
+      "model": "N",
+      "ridge": 0.003,
+      "validation_mse": 1.5531845864646208,
+      "validation_metrics": [
+        {
+          "duration_index": 0,
+          "tau": 0.5,
+          "n": 799,
+          "mean": 0.5067479929884028,
+          "variance": 0.2651056497349573,
+          "mse": 0.26481938833615,
+          "relative_bias": 0.013495985976805569,
+          "negative_fraction": 0.07509386733416772
+        },
+        {
+          "duration_index": 1,
+          "tau": 1.0,
+          "n": 399,
+          "mean": 1.023414243216147,
+          "variance": 0.32596179619052257,
+          "mse": 0.3256930761182871,
+          "relative_bias": 0.023414243216147046,
+          "negative_fraction": 0.03007518796992481
+        },
+        {
+          "duration_index": 2,
+          "tau": 2.0,
+          "n": 199,
+          "mean": 2.0275444691224114,
+          "variance": 0.687210121160934,
+          "mse": 0.6845155017484061,
+          "relative_bias": 0.013772234561205687,
+          "negative_fraction": 0.01507537688442211
+        },
+        {
+          "duration_index": 3,
+          "tau": 4.0,
+          "n": 99,
+          "mean": 4.020051871230083,
+          "variance": 1.6190857836721224,
+          "mse": 1.6031334593566768,
+          "relative_bias": 0.005012967807520807,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 4,
+          "tau": 8.0,
+          "n": 49,
+          "mean": 7.976508852377829,
+          "variance": 2.084867262839144,
+          "mse": 2.0428707853692374,
+          "relative_bias": -0.002936393452771413,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 5,
+          "tau": 16.0,
+          "n": 24,
+          "mean": 15.883092492533997,
+          "variance": 4.575034374842142,
+          "mse": 4.398075307858966,
+          "relative_bias": -0.007306719216625179,
+          "negative_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "N",
+      "ridge": 0.03,
+      "validation_mse": 1.0467501190255888,
+      "validation_metrics": [
+        {
+          "duration_index": 0,
+          "tau": 0.5,
+          "n": 799,
+          "mean": 0.4883856325696511,
+          "variance": 0.14903181385403513,
+          "mse": 0.14898018446387354,
+          "relative_bias": -0.023228734860697764,
+          "negative_fraction": 0.06758448060075094
+        },
+        {
+          "duration_index": 1,
+          "tau": 1.0,
+          "n": 399,
+          "mean": 0.986429225805563,
+          "variance": 0.23503762209214404,
+          "mse": 0.23463272128234494,
+          "relative_bias": -0.013570774194436974,
+          "negative_fraction": 0.022556390977443608
+        },
+        {
+          "duration_index": 2,
+          "tau": 2.0,
+          "n": 199,
+          "mean": 1.9676683503990973,
+          "variance": 0.515280203644494,
+          "mse": 0.5137361914534021,
+          "relative_bias": -0.016165824800451367,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 3,
+          "tau": 4.0,
+          "n": 99,
+          "mean": 3.9318565096356948,
+          "variance": 1.190478755809882,
+          "mse": 1.1830972531514388,
+          "relative_bias": -0.017035872591076306,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 4,
+          "tau": 8.0,
+          "n": 49,
+          "mean": 7.857083588022745,
+          "variance": 1.5625459305435625,
+          "mse": 1.551082338895942,
+          "relative_bias": -0.017864551497156822,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 5,
+          "tau": 16.0,
+          "n": 24,
+          "mean": 15.712024079782298,
+          "variance": 2.677608933163094,
+          "mse": 2.648972024906531,
+          "relative_bias": -0.017998495013606397,
+          "negative_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "N",
+      "ridge": 0.3,
+      "validation_mse": 0.7439819038803553,
+      "validation_metrics": [
+        {
+          "duration_index": 0,
+          "tau": 0.5,
+          "n": 799,
+          "mean": 0.484886493965965,
+          "variance": 0.10544661206469219,
+          "mse": 0.10554305689771261,
+          "relative_bias": -0.03022701206806999,
+          "negative_fraction": 0.058823529411764705
+        },
+        {
+          "duration_index": 1,
+          "tau": 1.0,
+          "n": 399,
+          "mean": 0.9717918546632117,
+          "variance": 0.187176562756922,
+          "mse": 0.18750314802789012,
+          "relative_bias": -0.02820814533678828,
+          "negative_fraction": 0.002506265664160401
+        },
+        {
+          "duration_index": 2,
+          "tau": 2.0,
+          "n": 199,
+          "mean": 1.9353153275054311,
+          "variance": 0.40185481226062,
+          "mse": 0.4040195482004671,
+          "relative_bias": -0.03234233624728444,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 3,
+          "tau": 4.0,
+          "n": 99,
+          "mean": 3.9064237762194263,
+          "variance": 0.8797509829939364,
+          "mse": 0.8796211190853732,
+          "relative_bias": -0.023394055945143433,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 4,
+          "tau": 8.0,
+          "n": 49,
+          "mean": 7.8278305836631175,
+          "variance": 1.2266980672775052,
+          "mse": 1.2313057207650533,
+          "relative_bias": -0.021521177042110318,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 5,
+          "tau": 16.0,
+          "n": 24,
+          "mean": 15.483894410512987,
+          "variance": 1.4499483660583277,
+          "mse": 1.6558988303056357,
+          "relative_bias": -0.03225659934293834,
+          "negative_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "N",
+      "ridge": 3.0,
+      "validation_mse": 0.7541925675307689,
+      "validation_metrics": [
+        {
+          "duration_index": 0,
+          "tau": 0.5,
+          "n": 799,
+          "mean": 0.49610891452388833,
+          "variance": 0.092241195819691,
+          "mse": 0.09214089056384625,
+          "relative_bias": -0.007782170952223333,
+          "negative_fraction": 0.030037546933667083
+        },
+        {
+          "duration_index": 1,
+          "tau": 1.0,
+          "n": 399,
+          "mean": 1.0050943466706832,
+          "variance": 0.17352121541591925,
+          "mse": 0.17311227751972005,
+          "relative_bias": 0.005094346670683203,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 2,
+          "tau": 2.0,
+          "n": 199,
+          "mean": 2.0252790661361804,
+          "variance": 0.44378894362605537,
+          "mse": 0.442197879616672,
+          "relative_bias": 0.01263953306809018,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 3,
+          "tau": 4.0,
+          "n": 99,
+          "mean": 4.082113509636113,
+          "variance": 1.0259666484498977,
+          "mse": 1.022345977435366,
+          "relative_bias": 0.020528377409028353,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 4,
+          "tau": 8.0,
+          "n": 49,
+          "mean": 8.177306455260144,
+          "variance": 1.4141669992538246,
+          "mse": 1.416744027325562,
+          "relative_bias": 0.022163306907518,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 5,
+          "tau": 16.0,
+          "n": 24,
+          "mean": 16.02564063288266,
+          "variance": 1.4378680806979036,
+          "mse": 1.3786143527234478,
+          "relative_bias": 0.0016025395551662047,
+          "negative_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "N",
+      "ridge": 30.0,
+      "validation_mse": 1.456171735898752,
+      "validation_metrics": [
+        {
+          "duration_index": 0,
+          "tau": 0.5,
+          "n": 799,
+          "mean": 0.5478791939924298,
+          "variance": 0.0741759889462861,
+          "mse": 0.07637557013242896,
+          "relative_bias": 0.09575838798485958,
+          "negative_fraction": 0.01877346683354193
+        },
+        {
+          "duration_index": 1,
+          "tau": 1.0,
+          "n": 399,
+          "mean": 1.0862561748324784,
+          "variance": 0.22773490378070582,
+          "mse": 0.2346042673075604,
+          "relative_bias": 0.08625617483247838,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 2,
+          "tau": 2.0,
+          "n": 199,
+          "mean": 2.1547215555144503,
+          "variance": 0.743083781402773,
+          "mse": 0.7632884517898015,
+          "relative_bias": 0.07736077775722516,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 3,
+          "tau": 4.0,
+          "n": 99,
+          "mean": 4.299192940221941,
+          "variance": 1.8509040820606995,
+          "mse": 1.9217244967104525,
+          "relative_bias": 0.07479823505548522,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 4,
+          "tau": 8.0,
+          "n": 49,
+          "mean": 8.55005002768462,
+          "variance": 2.5896030549609987,
+          "mse": 2.839309045978869,
+          "relative_bias": 0.06875625346057745,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 5,
+          "tau": 16.0,
+          "n": 24,
+          "mean": 16.52016194989348,
+          "variance": 2.745558395850169,
+          "mse": 2.9017285834734,
+          "relative_bias": 0.03251012186834257,
+          "negative_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "N",
+      "ridge": 300.0,
+      "validation_mse": 3.6533954855646953,
+      "validation_metrics": [
+        {
+          "duration_index": 0,
+          "tau": 0.5,
+          "n": 799,
+          "mean": 0.5316367928190185,
+          "variance": 0.11213314848260711,
+          "mse": 0.11299369327954871,
+          "relative_bias": 0.06327358563803709,
+          "negative_fraction": 0.006257822277847309
+        },
+        {
+          "duration_index": 1,
+          "tau": 1.0,
+          "n": 399,
+          "mean": 1.0548758534141405,
+          "variance": 0.4253356800150343,
+          "mse": 0.4272810350924006,
+          "relative_bias": 0.054875853414140474,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 2,
+          "tau": 2.0,
+          "n": 199,
+          "mean": 2.0935137573929534,
+          "variance": 1.4218255086571412,
+          "mse": 1.4234254796765922,
+          "relative_bias": 0.04675687869647671,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 3,
+          "tau": 4.0,
+          "n": 99,
+          "mean": 4.178480692566697,
+          "variance": 3.69759034066883,
+          "mse": 3.692096300907425,
+          "relative_bias": 0.04462017314167421,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 4,
+          "tau": 8.0,
+          "n": 49,
+          "mean": 8.317141873965065,
+          "variance": 6.538125329141587,
+          "mse": 6.505273168197504,
+          "relative_bias": 0.03964273424563314,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 5,
+          "tau": 16.0,
+          "n": 24,
+          "mean": 15.982695556839507,
+          "variance": 10.183308305198196,
+          "mse": 9.759303236234699,
+          "relative_bias": -0.001081527697530782,
+          "negative_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "N",
+      "ridge": 3000.0,
+      "validation_mse": 6.828488632068617,
+      "validation_metrics": [
+        {
+          "duration_index": 0,
+          "tau": 0.5,
+          "n": 799,
+          "mean": 0.4936996943016298,
+          "variance": 0.18438632120544593,
+          "mse": 0.18419524369162493,
+          "relative_bias": -0.012600611396740402,
+          "negative_fraction": 0.011264080100125156
+        },
+        {
+          "duration_index": 1,
+          "tau": 1.0,
+          "n": 399,
+          "mean": 0.9915855793531906,
+          "variance": 0.6564447791243914,
+          "mse": 0.654870356588876,
+          "relative_bias": -0.008414420646809417,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 2,
+          "tau": 2.0,
+          "n": 199,
+          "mean": 1.984211211937706,
+          "variance": 2.1256143344468725,
+          "mse": 2.1151821412077765,
+          "relative_bias": -0.007894394031147,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 3,
+          "tau": 4.0,
+          "n": 99,
+          "mean": 3.9740714913459225,
+          "variance": 5.626460035996042,
+          "mse": 5.570299393900541,
+          "relative_bias": -0.006482127163519369,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 4,
+          "tau": 8.0,
+          "n": 49,
+          "mean": 7.918708840057499,
+          "variance": 11.311467030973951,
+          "mse": 11.087229017720505,
+          "relative_bias": -0.010161394992812656,
+          "negative_fraction": 0.0
+        },
+        {
+          "duration_index": 5,
+          "tau": 16.0,
+          "n": 24,
+          "mean": 15.279886218946592,
+          "variance": 21.746704467797578,
+          "mse": 21.359155639302383,
+          "relative_bias": -0.04500711131583801,
+          "negative_fraction": 0.0
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "cg_relative_residual_max": 1.4359053446144704e-13,
+    "linear_system_relative_residual_max": 1.4359053446144704e-13,
+    "cg_info": [],
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.20550319606661066,
+      1.4333906469663074,
+      7.178483724103143,
+      59.70210665894365,
+      602.9927256825147
+    ],
+    "constraint_max_abs_error": 4.618527782440651e-14,
+    "nfeatures_total": 2018,
+    "nfeatures_active": 2013,
+    "ridge": 0.3,
+    "ntrain": 4707,
+    "solver": "eigh",
+    "prepared_covariance_method": "dense_centered_blas",
+    "prepared_feature_density": 0.3776681652116564,
+    "prepare_seconds": 0.9645187520000036,
+    "solve_seconds": 0.03077221599960467,
+    "fold": 1,
+    "model": "N",
+    "selected_validation_mse": 0.7439819038803553
+  }
+}

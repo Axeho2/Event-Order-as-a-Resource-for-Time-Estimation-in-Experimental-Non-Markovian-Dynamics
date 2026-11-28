@@ -26,6 +26,7 @@ def run_record(record, threads, keep_cache=False):
         ('shuffle', ['--run', 'shuffle', '--shuffle']),
         ('delta0.1', ['--delta-check']),
         ('ties', ['--tie-check']),
+        ('deploy', ['--deploy']),
     ]
     summary = []
     for phase, options in phases:
@@ -50,9 +51,9 @@ def run_record(record, threads, keep_cache=False):
             suffix = {'shuffle': '*shuffle1', 'delta0.1': '*delta0.1_shuffle0',
                       'ties': 'tie20261127_*'}[phase]
             for path in (ROOT/'cache'/record).glob(suffix):
-                shutil.rmtree(path)
+                shutil.rmtree(path, ignore_errors=True)
     if not keep_cache:
-        shutil.rmtree(ROOT/'cache'/record)
+        shutil.rmtree(ROOT/'cache'/record, ignore_errors=True)
     return {'record_id': record, 'status': 'complete', 'phases': summary,
             'seconds': time.monotonic()-began}
 

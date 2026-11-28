@@ -1,0 +1,220 @@
+{
+  "record_id": "WT_Dorsal_2008-06-27-0",
+  "filename": "Stafford2009_WT_37C_Dorsal_2008-06-27-0.h5",
+  "genotype": "WT",
+  "region": "Dorsal",
+  "date": "2008-06-27",
+  "session_on_date": 0,
+  "genotype_date_group": "WT_2008-06-27",
+  "biological_replication_unit": "unknown; file is recording unit, not proven independent animal/retina",
+  "temperature_C": 37,
+  "age_postnatal_days": 6.0,
+  "units": 193,
+  "spikes": 570240,
+  "record_start": 0.003,
+  "record_stop": 7198.87745,
+  "duration": 7198.87445,
+  "summary_duration": 7199.0,
+  "sampling_frequency": 20000,
+  "sampling_resolution": 5e-05,
+  "sample_grid_max_error_samples": 1.4901161193847656e-08,
+  "total_rate_Hz": 79.21238298578744,
+  "min_unit_rate_Hz": 0.019447484599484855,
+  "median_unit_rate_Hz": 0.38714385413403063,
+  "max_unit_rate_Hz": 1.1314268718771723,
+  "unique_positions": 139,
+  "genotype_source": "filename; absent from HDF5 meta",
+  "boundary_source": "author-reader observable spike-range convention; acquisition boundaries unknown",
+  "sha256": "36e6cd3ee36a68ab68293c0ffb7a6305933c104fd4b05b2c537502e88e093a20",
+  "git_blob_sha1": "b9fa754a41871bdde0d74c242bcdeb1bd8fee029",
+  "hdf5_keys": [
+    "array",
+    "epos",
+    "meta/age",
+    "meta/key",
+    "meta/species",
+    "names",
+    "sCount",
+    "spikes",
+    "summary/N",
+    "summary/duration",
+    "summary/frate",
+    "summary/totalspikes"
+  ],
+  "hdf5_meta": {
+    "age": [
+      6.0
+    ],
+    "key": [
+      "Stafford2009"
+    ],
+    "species": [
+      "mouse"
+    ]
+  },
+  "summary_duration_equals_ceil_spike_span": true,
+  "rounded_summary_rate_max_difference_Hz": 1.987187717222838e-05,
+  "same_unit_isi_ms_quantiles": {
+    "0": 0.3,
+    "0.01": 5.65,
+    "0.1": 32.0,
+    "0.25": 46.95,
+    "0.5": 80.35,
+    "0.75": 159.35,
+    "0.9": 406.05,
+    "0.99": 62761.84400000004,
+    "1": 1326396.15
+  },
+  "same_unit_isi_lt_0p5ms_fraction": 0.0006455608046354072,
+  "same_unit_isi_lt_1ms_fraction": 0.0006455608046354072,
+  "same_unit_isi_lt_2ms_fraction": 0.0013297149182435835,
+  "same_unit_isi_lt_3ms_fraction": 0.003185702231570379,
+  "zero_same_unit_isis": 0,
+  "duplicate_complete_unit_trains": [],
+  "tied_sample_groups": 3371,
+  "events_in_tied_samples": 6756,
+  "events_in_tied_samples_fraction": 0.011847643097643098,
+  "max_events_in_one_sample": 3,
+  "rates_by_window": {
+    "1": {
+      "bin_width_s": 1,
+      "complete_bins": 7198,
+      "rate_quantiles_Hz": {
+        "0": 0.0,
+        "0.01": 0.0,
+        "0.1": 0.0,
+        "0.25": 2.0,
+        "0.5": 22.0,
+        "0.75": 127.0,
+        "0.9": 246.0,
+        "0.99": 433.0,
+        "1": 634.0
+      },
+      "zero_bin_fraction": 0.14003889969435954,
+      "count_Fano": 149.266572100074,
+      "quarter_mean_rates_Hz": [
+        75.11222222222223,
+        93.90055555555556,
+        84.0911617565314,
+        63.77598665925514
+      ],
+      "last_first_quarter_rate_ratio": 0.8490760194868363
+    },
+    "10": {
+      "bin_width_s": 10,
+      "complete_bins": 719,
+      "rate_quantiles_Hz": {
+        "0": 0.3,
+        "0.01": 0.8,
+        "0.1": 1.9,
+        "0.25": 9.75,
+        "0.5": 55.2,
+        "0.75": 137.85000000000002,
+        "0.9": 199.3,
+        "0.99": 279.34200000000016,
+        "1": 337.8
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 779.5374433269503,
+      "quarter_mean_rates_Hz": [
+        75.11222222222221,
+        93.90055555555554,
+        84.04777777777777,
+        64.0877094972067
+      ],
+      "last_first_quarter_rate_ratio": 0.8532261142214765
+    },
+    "30": {
+      "bin_width_s": 30,
+      "complete_bins": 239,
+      "rate_quantiles_Hz": {
+        "0": 1.4666666666666666,
+        "0.01": 1.9266666666666667,
+        "0.1": 20.080000000000002,
+        "0.25": 42.2,
+        "0.5": 80.4,
+        "0.75": 113.41666666666666,
+        "0.9": 135.86,
+        "0.99": 169.99866666666668,
+        "1": 183.8
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 750.1059390724495,
+      "quarter_mean_rates_Hz": [
+        75.11222222222223,
+        93.90055555555556,
+        84.0477777777778,
+        64.0
+      ],
+      "last_first_quarter_rate_ratio": 0.8520584015029362
+    },
+    "60": {
+      "bin_width_s": 60,
+      "complete_bins": 119,
+      "rate_quantiles_Hz": {
+        "0": 15.816666666666666,
+        "0.01": 18.927666666666667,
+        "0.1": 51.123333333333335,
+        "0.25": 67.85,
+        "0.5": 82.78333333333333,
+        "0.75": 93.325,
+        "0.9": 103.36,
+        "0.99": 114.86966666666666,
+        "1": 120.88333333333334
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 315.9710314615547,
+      "quarter_mean_rates_Hz": [
+        75.11222222222223,
+        93.90055555555556,
+        84.04777777777778,
+        64.26264367816091
+      ],
+      "last_first_quarter_rate_ratio": 0.8555550851369775
+    },
+    "120": {
+      "bin_width_s": 120,
+      "complete_bins": 59,
+      "rate_quantiles_Hz": {
+        "0": 45.90833333333333,
+        "0.01": 47.09733333333333,
+        "0.1": 57.10333333333333,
+        "0.25": 67.51666666666668,
+        "0.5": 84.90833333333333,
+        "0.75": 93.2625,
+        "0.9": 98.60166666666667,
+        "0.99": 102.058,
+        "1": 102.725
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 379.8844075962443,
+      "quarter_mean_rates_Hz": [
+        75.11222222222223,
+        93.90055555555554,
+        84.04777777777778,
+        64.42202380952381
+      ],
+      "last_first_quarter_rate_ratio": 0.8576769785738587
+    }
+  },
+  "five_temporal_block_spikes": [
+    103696,
+    132333,
+    131638,
+    114773,
+    87800
+  ],
+  "five_temporal_block_rates_Hz": [
+    72.02237010814933,
+    91.91228498227247,
+    91.4295706323924,
+    79.71593392630982,
+    60.981755279813214
+  ],
+  "adjacent_temporal_blocks_unit_fraction_JS_divergence_nats": [
+    0.012213664078116818,
+    0.005311590762749947,
+    0.0306926583445514,
+    0.03864902208517906
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "record_id": "Beta2KO_Ventral_2008-02-05-4",
+  "filename": "Stafford2009_Beta2KO_37C_Ventral_2008-02-05-4.h5",
+  "genotype": "Beta2KO",
+  "region": "Ventral",
+  "date": "2008-02-05",
+  "session_on_date": 4,
+  "genotype_date_group": "Beta2KO_2008-02-05",
+  "biological_replication_unit": "unknown; file is recording unit, not proven independent animal/retina",
+  "temperature_C": 37,
+  "age_postnatal_days": 6.0,
+  "units": 322,
+  "spikes": 403343,
+  "record_start": 500.00005,
+  "record_stop": 3499.90345,
+  "duration": 2999.9034,
+  "summary_duration": 3000.0,
+  "sampling_frequency": 20000,
+  "sampling_resolution": 5e-05,
+  "sample_grid_max_error_samples": 7.450580596923828e-09,
+  "total_rate_Hz": 134.45199602093854,
+  "min_unit_rate_Hz": 0.00300009660311062,
+  "median_unit_rate_Hz": 0.25484153923089653,
+  "max_unit_rate_Hz": 3.4794453714742946,
+  "unique_positions": 198,
+  "genotype_source": "filename; absent from HDF5 meta",
+  "boundary_source": "author-reader observable spike-range convention; acquisition boundaries unknown",
+  "sha256": "b8c44196cd30adff103a82e4cb12bbcfde0ba7ebe4563b6f870fa503c5db9de9",
+  "git_blob_sha1": "05d3135dae5ac6f0227754cae6a8d09a08985e5e",
+  "hdf5_keys": [
+    "array",
+    "epos",
+    "meta/age",
+    "meta/key",
+    "meta/species",
+    "names",
+    "sCount",
+    "spikes",
+    "summary/N",
+    "summary/duration",
+    "summary/frate",
+    "summary/totalspikes"
+  ],
+  "hdf5_meta": {
+    "age": [
+      6.0
+    ],
+    "key": [
+      "Stafford2009"
+    ],
+    "species": [
+      "mouse"
+    ]
+  },
+  "summary_duration_equals_ceil_spike_span": true,
+  "rounded_summary_rate_max_difference_Hz": 0.00011237147429454808,
+  "same_unit_isi_ms_quantiles": {
+    "0": 0.3,
+    "0.01": 6.8,
+    "0.1": 31.85,
+    "0.25": 83.5,
+    "0.5": 191.2,
+    "0.75": 412.25,
+    "0.9": 3999.1,
+    "0.99": 38100.519999999975,
+    "1": 2186949.85
+  },
+  "same_unit_isi_lt_0p5ms_fraction": 2.7293863098945217e-05,
+  "same_unit_isi_lt_1ms_fraction": 3.473764394411209e-05,
+  "same_unit_isi_lt_2ms_fraction": 0.0005880586867681833,
+  "same_unit_isi_lt_3ms_fraction": 0.0018956828552358315,
+  "zero_same_unit_isis": 0,
+  "duplicate_complete_unit_trains": [],
+  "tied_sample_groups": 3532,
+  "events_in_tied_samples": 7117,
+  "events_in_tied_samples_fraction": 0.017645031648001824,
+  "max_events_in_one_sample": 3,
+  "rates_by_window": {
+    "1": {
+      "bin_width_s": 1,
+      "complete_bins": 2999,
+      "rate_quantiles_Hz": {
+        "0": 1.0,
+        "0.01": 7.0,
+        "0.1": 29.80000000000001,
+        "0.25": 56.0,
+        "0.5": 96.0,
+        "0.75": 157.0,
+        "0.9": 247.20000000000027,
+        "0.99": 924.1999999999998,
+        "1": 1402.0
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 174.03036051660303,
+      "quarter_mean_rates_Hz": [
+        148.71066666666667,
+        123.62266666666666,
+        131.172,
+        134.41655540720961
+      ],
+      "last_first_quarter_rate_ratio": 0.903879717710518
+    },
+    "10": {
+      "bin_width_s": 10,
+      "complete_bins": 299,
+      "rate_quantiles_Hz": {
+        "0": 29.9,
+        "0.01": 45.442,
+        "0.1": 79.28,
+        "0.25": 94.75,
+        "0.5": 112.3,
+        "0.75": 137.35000000000002,
+        "0.9": 177.76,
+        "0.99": 509.56799999999856,
+        "1": 685.2
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 577.3995869061721,
+      "quarter_mean_rates_Hz": [
+        148.71066666666667,
+        123.62266666666665,
+        131.172,
+        134.7418918918919
+      ],
+      "last_first_quarter_rate_ratio": 0.9060674322300927
+    },
+    "30": {
+      "bin_width_s": 30,
+      "complete_bins": 99,
+      "rate_quantiles_Hz": {
+        "0": 67.1,
+        "0.01": 83.13933333333334,
+        "0.1": 96.63333333333334,
+        "0.25": 105.9,
+        "0.5": 117.26666666666667,
+        "0.75": 138.78333333333333,
+        "0.9": 210.3133333333334,
+        "0.99": 291.1186666666666,
+        "1": 298.56666666666666
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 507.4305922536189,
+      "quarter_mean_rates_Hz": [
+        148.71066666666667,
+        123.62266666666669,
+        131.172,
+        134.90555555555557
+      ],
+      "last_first_quarter_rate_ratio": 0.9071679831679115
+    },
+    "60": {
+      "bin_width_s": 60,
+      "complete_bins": 49,
+      "rate_quantiles_Hz": {
+        "0": 97.9,
+        "0.01": 98.196,
+        "0.1": 105.36666666666666,
+        "0.25": 112.38333333333334,
+        "0.5": 126.13333333333334,
+        "0.75": 152.83333333333334,
+        "0.9": 172.26666666666668,
+        "0.99": 198.8133333333333,
+        "1": 201.13333333333333
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 332.749710105466,
+      "quarter_mean_rates_Hz": [
+        150.02820512820512,
+        121.14999999999998,
+        130.93055555555557,
+        135.86666666666667
+      ],
+      "last_first_quarter_rate_ratio": 0.9056074926082276
+    },
+    "120": {
+      "bin_width_s": 120,
+      "complete_bins": 24,
+      "rate_quantiles_Hz": {
+        "0": 102.41666666666667,
+        "0.01": 104.41958333333334,
+        "0.1": 114.46583333333334,
+        "0.25": 121.94583333333334,
+        "0.5": 129.07083333333333,
+        "0.75": 141.97291666666666,
+        "0.9": 171.0008333333333,
+        "0.99": 185.14675,
+        "1": 187.81666666666666
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 401.99428646980596,
+      "quarter_mean_rates_Hz": [
+        150.03194444444443,
+        124.83611111111112,
+        130.29444444444445,
+        135.82916666666668
+      ],
+      "last_first_quarter_rate_ratio": 0.9053349749590367
+    }
+  },
+  "five_temporal_block_spikes": [
+    92456,
+    74899,
+    77856,
+    78682,
+    79450
+  ],
+  "five_temporal_block_rates_Hz": [
+    154.09829529844194,
+    124.83568637576796,
+    129.7641784065447,
+    131.14088940330547,
+    132.42093062063265
+  ],
+  "adjacent_temporal_blocks_unit_fraction_JS_divergence_nats": [
+    0.059011282956591735,
+    0.021535466765677705,
+    0.02176423393097808,
+    0.015150753823709676
+  ]
+}

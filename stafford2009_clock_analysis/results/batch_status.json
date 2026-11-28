@@ -1,0 +1,930 @@
+[
+  {
+    "record_id": "Beta2KO_Dorsal_2008-06-19-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 81.55861169399941
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 58.14419584800089
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 23.961859734999962
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 23.7726792450012
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 14.374024048000138
+      }
+    ],
+    "seconds": 201.83500233799896
+  },
+  {
+    "record_id": "Beta2KO_Temporal_2008-02-29-4",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 96.54609443999834
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 69.3910402370002
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 32.84689305900065
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 32.86931008099964
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 16.273270430001503
+      }
+    ],
+    "seconds": 247.95075913899927
+  },
+  {
+    "record_id": "Beta2KO_Temporal_2008-02-28-6",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 136.97690219800097
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 92.88564635500006
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 26.094081483999616
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 26.502683448001335
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 24.984985667999354
+      }
+    ],
+    "seconds": 307.45980688599957
+  },
+  {
+    "record_id": "Beta2KO_Dorsal_2008-02-05-5",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 57.471563655000864
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 44.68356242000118
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 17.316348894999464
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 20.157934647999355
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 10.713039547001245
+      }
+    ],
+    "seconds": 150.35838323799908
+  },
+  {
+    "record_id": "Beta2KO_Temporal_2008-01-29-4",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 49.01439575400036
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 37.99328487800085
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 17.68545446600001
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 16.934407437998743
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 9.609356321001542
+      }
+    ],
+    "seconds": 131.2519480030005
+  },
+  {
+    "record_id": "WT_Dorsal_2008-10-11-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 49.07511090499975
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 39.92605948200071
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 17.569066902000486
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 15.431685292000111
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 10.1976759019999
+      }
+    ],
+    "seconds": 132.2402844799999
+  },
+  {
+    "record_id": "WT_Nasal_2008-05-08-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 46.022236640999836
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 33.96957137900063
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 13.691024020999976
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 13.263978181999846
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 7.547121307999987
+      }
+    ],
+    "seconds": 114.52582609700039
+  },
+  {
+    "record_id": "Beta2KO_Dorsal_2008-06-06-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 57.885894359000304
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 40.586949358999846
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 18.20348899899909
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 18.65199206500074
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 9.190538436998395
+      }
+    ],
+    "seconds": 144.53846878200056
+  },
+  {
+    "record_id": "WT_Dorsal_2008-10-11-3",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 39.811198709001474
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 30.665209995000623
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 13.132733925000139
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 14.378933306001272
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 7.392371721998643
+      }
+    ],
+    "seconds": 105.41278455399879
+  },
+  {
+    "record_id": "WT_Nasal_2008-10-13-2",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 42.239874442000655
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 33.68290058400089
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 14.892383751001034
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 14.803239232000124
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 7.516161909999937
+      }
+    ],
+    "seconds": 113.17380570499881
+  },
+  {
+    "record_id": "Beta2KO_Ventral_2008-06-28-1",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 48.396128648999365
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 38.409152586000346
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 18.070666501000233
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 19.28867052500027
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 8.378843088999929
+      }
+    ],
+    "seconds": 132.56544857399967
+  },
+  {
+    "record_id": "WT_Nasal_2008-10-11-2",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 38.9095746160001
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 29.086380077000285
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 14.601012376999279
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 14.487206488000083
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 6.901682040999731
+      }
+    ],
+    "seconds": 104.01401411600091
+  },
+  {
+    "record_id": "WT_Temporal_2008-10-13-1",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 38.25461222500053
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 30.74436623800102
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 14.847230700001091
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 14.742470983001112
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 8.03873874599958
+      }
+    ],
+    "seconds": 106.6605124609996
+  },
+  {
+    "record_id": "WT_Temporal_2008-10-10-1",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 33.55607534199953
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 26.91165558099965
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 12.030771978999837
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 12.063552035000612
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 8.120365909999236
+      }
+    ],
+    "seconds": 92.7203689550006
+  },
+  {
+    "record_id": "Beta2KO_Ventral_2008-10-24-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 43.40725190400008
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 37.26161853400117
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 18.614523951000592
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 20.91604566999922
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 7.8100245840014395
+      }
+    ],
+    "seconds": 128.0277702550011
+  },
+  {
+    "record_id": "Beta2KO_Nasal_2008-01-29-3",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 17.347048454001197
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 21.994862689
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 14.092281244000333
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 12.478243603998635
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 5.124555905000307
+      }
+    ],
+    "seconds": 71.05394041799991
+  },
+  {
+    "record_id": "Beta2KO_Ventral_2008-02-05-4",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 29.579404824999074
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 23.078372346000833
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 11.834756179001488
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 12.590053105999687
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 5.940552135998587
+      }
+    ],
+    "seconds": 83.03649237900026
+  },
+  {
+    "record_id": "WT_Ventral_2008-10-16-2",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 32.454886142999385
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 24.373784859999432
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 11.619831306999913
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 12.025984441999753
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 4.815494814998601
+      }
+    ],
+    "seconds": 85.33596331599983
+  },
+  {
+    "record_id": "WT_Nasal_2008-05-08-1",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 38.42780295299963
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 28.803906462999294
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 13.851774168000702
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 14.65965287400104
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 5.509777649000171
+      }
+    ],
+    "seconds": 101.28531430200019
+  },
+  {
+    "record_id": "WT_Nasal_2008-05-08-2",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 37.18935333900117
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 27.209726687999137
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 14.149329447000127
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 14.32687407099911
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 5.899948670999947
+      }
+    ],
+    "seconds": 98.8161073170013
+  },
+  {
+    "record_id": "WT_Ventral_2008-02-05-2",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 18.10181620900039
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 13.910194934000174
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 6.004542509001112
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 6.867222283999581
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 3.6247829840012855
+      }
+    ],
+    "seconds": 48.526086879001014
+  },
+  {
+    "record_id": "Beta2KO_Nasal_2008-10-24-2",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 34.55610081699888
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 28.738601146998917
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 15.920003743000052
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 16.985902559999886
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 5.792083917000127
+      }
+    ],
+    "seconds": 102.00956060300086
+  },
+  {
+    "record_id": "WT_Ventral_2008-10-13-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 27.405438417999903
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 23.101265115999922
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 11.960014337999382
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 12.28009072399982
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 5.033711939999193
+      }
+    ],
+    "seconds": 79.81459223500133
+  },
+  {
+    "record_id": "Beta2KO_Nasal_2008-06-28-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 37.10951520500021
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 29.853043258999605
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 17.720702881999387
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 16.888702227000977
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 5.8730587610007206
+      }
+    ],
+    "seconds": 107.46580735600037
+  },
+  {
+    "record_id": "WT_Temporal_2008-10-16-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 25.506012464000378
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 21.15743886400014
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 11.865026199999193
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 11.57124754799952
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 4.511217225001019
+      }
+    ],
+    "seconds": 74.6552067649991
+  },
+  {
+    "record_id": "WT_Temporal_2008-06-27-2",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 25.376055217999237
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 21.637590108999575
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 11.620933075999346
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 11.28863678000016
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 4.35083602099985
+      }
+    ],
+    "seconds": 74.31048693400044
+  },
+  {
+    "record_id": "WT_Dorsal_2008-06-27-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 27.552668505999463
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 22.694202193999445
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 14.294259127998885
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 15.078713241000514
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 4.642823510999733
+      }
+    ],
+    "seconds": 84.29306788699978
+  },
+  {
+    "record_id": "WT_Dorsal_2008-02-08-0",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 7.943167931000062
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 10.826932837999266
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 5.432217159999709
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 5.590642260000095
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 2.3211112200006028
+      }
+    ],
+    "seconds": 32.13530227699994
+  },
+  {
+    "record_id": "WT_Ventral_2008-10-11-1",
+    "status": "complete",
+    "phases": [
+      {
+        "phase": "main",
+        "returncode": 0,
+        "seconds": 24.745776009998735
+      },
+      {
+        "phase": "shuffle",
+        "returncode": 0,
+        "seconds": 21.199102576998484
+      },
+      {
+        "phase": "delta0.1",
+        "returncode": 0,
+        "seconds": 11.138543263001338
+      },
+      {
+        "phase": "ties",
+        "returncode": 0,
+        "seconds": 11.582776448000004
+      },
+      {
+        "phase": "deploy",
+        "returncode": 0,
+        "seconds": 4.069070120998731
+      }
+    ],
+    "seconds": 72.77069758700054
+  }
+]

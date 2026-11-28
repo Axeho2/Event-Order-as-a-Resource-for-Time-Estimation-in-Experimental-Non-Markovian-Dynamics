@@ -1,0 +1,8 @@
+{
+  "record_id": "Beta2KO_Ventral_2008-06-28-1",
+  "run": "delta0.1",
+  "delta": 0.1,
+  "tie_seed": 20261126,
+  "signature_hash": "5ca19199e8e4da2c72579ae5237d5589cc3eb5fca24340f03817fd86e0296a3c",
+  "models": "original main-analysis held-out models; no refitting"
+}

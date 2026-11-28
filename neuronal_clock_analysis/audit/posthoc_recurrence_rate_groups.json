@@ -1,0 +1,62 @@
+[
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "group": "above_15Hz",
+    "n_channels": 27,
+    "raw_event_fraction": 0.7320591067121383,
+    "same_channel_pair_fraction": 0.9600496683920725,
+    "recurrence_variance_covariance_share": 0.9590338710683372,
+    "recurrence_response": 0.2943133522906496,
+    "recurrence_response_fraction": 0.9285217968931315
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "group": "published_band",
+    "n_channels": 1379,
+    "raw_event_fraction": 0.23225635956946308,
+    "same_channel_pair_fraction": 0.03967786262294036,
+    "recurrence_variance_covariance_share": 0.04138044206483306,
+    "recurrence_response": 0.022488215109549865,
+    "recurrence_response_fraction": 0.07094750455568066
+  },
+  {
+    "record": "BIC_recordings/d2_BIC.mat",
+    "group": "below_point1Hz",
+    "n_channels": 2662,
+    "raw_event_fraction": 0.03568453371839869,
+    "same_channel_pair_fraction": 0.0002724689849871669,
+    "recurrence_variance_covariance_share": -0.0004143131331733899,
+    "recurrence_response": 0.00016821540450478003,
+    "recurrence_response_fraction": 0.0005306985511878374
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "group": "above_15Hz",
+    "n_channels": 22,
+    "raw_event_fraction": 0.7774985989917343,
+    "same_channel_pair_fraction": 0.9428870909407525,
+    "recurrence_variance_covariance_share": 0.9575182817177974,
+    "recurrence_response": 0.2514241519278973,
+    "recurrence_response_fraction": 0.8979838114616059
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "group": "published_band",
+    "n_channels": 738,
+    "raw_event_fraction": 0.16904329834744314,
+    "same_channel_pair_fraction": 0.056749896186355536,
+    "recurrence_variance_covariance_share": 0.042400568830185614,
+    "recurrence_response": 0.028343415061935256,
+    "recurrence_response_fraction": 0.10123103803668766
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "group": "below_point1Hz",
+    "n_channels": 3245,
+    "raw_event_fraction": 0.053458102660822515,
+    "same_channel_pair_fraction": 0.0003630128728919133,
+    "recurrence_variance_covariance_share": 8.114945201556059e-05,
+    "recurrence_response": 0.0002198322469823087,
+    "recurrence_response_fraction": 0.0007851505017065909
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "record": "BIC_recordings/d2_BIC.mat",
+  "label": "d2_BIC_shuffled_fullgrid",
+  "control": "shuffled",
+  "reference_run": "d2_BIC_main",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tie_seed": 20261126,
+  "shuffle": true,
+  "guard_seconds": 9.0,
+  "cap_per_block_per_duration": 1200,
+  "delta": 0.2,
+  "nominal_durations": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.6
+  ],
+  "log_counts": false,
+  "nwindows_total": 54960,
+  "n_count_features": 4934,
+  "n_additional_order_features": 512,
+  "elapsed_seconds": 117.55300031599927,
+  "center_windows_identical_to_main": true,
+  "N_model_refitted": false,
+  "Sigma_model_refitted": true,
+  "Sigma_penalty_retuned": true,
+  "Sigma_candidate_penalties": [
+    0.003,
+    0.03,
+    0.3,
+    3.0,
+    30.0,
+    300.0,
+    3000.0
+  ],
+  "Sigma_penalty_policy": "same full main ridge grid",
+  "prepared_dense_limit": 6000,
+  "training_and_validation_use_center_windows_only": true,
+  "bootstrap_interpretation": "paired temporal blocks within heldout folds; fitted models held fixed",
+  "model_sources": [
+    {
+      "fold": 0,
+      "model": "N",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold0_N.npz",
+      "sha256": "44da6ecefcd0ac71723b1c076675eaea9cb256afae72800293f88d42b76eceaa",
+      "main_selected_ridge": 3.0,
+      "reused_model": true
+    },
+    {
+      "fold": 0,
+      "model": "Sigma",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold0_Sigma.npz",
+      "sha256": "88ca0b8332fcf3902b2c7ada5a0feec966a6f7ba73554a036b88458280cccabd",
+      "main_selected_ridge": 0.3,
+      "reused_model": false
+    },
+    {
+      "fold": 1,
+      "model": "N",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold1_N.npz",
+      "sha256": "fc844aadb28e1a488b1ffcccb354e27143ceea3de855283426e8126d0d95aa82",
+      "main_selected_ridge": 3.0,
+      "reused_model": true
+    },
+    {
+      "fold": 1,
+      "model": "Sigma",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold1_Sigma.npz",
+      "sha256": "10ffe5809c7845ccf7e2044175d37bf331cd9117cef43834953f60bd7cd7f284",
+      "main_selected_ridge": 0.3,
+      "reused_model": false
+    },
+    {
+      "fold": 2,
+      "model": "N",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold2_N.npz",
+      "sha256": "124821f89f90f8d84170e144100354b97d77a13da7e7ea0f889dede7cf5a4741",
+      "main_selected_ridge": 3.0,
+      "reused_model": true
+    },
+    {
+      "fold": 2,
+      "model": "Sigma",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold2_Sigma.npz",
+      "sha256": "e48196076e59d4c8f9a0239c05352cce8c42eebb0d164be0098b05e1d358a617",
+      "main_selected_ridge": 0.3,
+      "reused_model": false
+    },
+    {
+      "fold": 3,
+      "model": "N",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold3_N.npz",
+      "sha256": "6a52a734aa00d655df85f0e758d8700021e85a7dd83484dcfe911826e2512ac3",
+      "main_selected_ridge": 0.3,
+      "reused_model": true
+    },
+    {
+      "fold": 3,
+      "model": "Sigma",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold3_Sigma.npz",
+      "sha256": "2efc7077dddbf5f03d342056412285079df32f21a6a16d047f6c31da8d736f13",
+      "main_selected_ridge": 0.3,
+      "reused_model": false
+    },
+    {
+      "fold": 4,
+      "model": "N",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold4_N.npz",
+      "sha256": "7dba0a33ba47d72ee7df97697e3ea9fa1a60ab5c4fc4d7eace1249318e77abfe",
+      "main_selected_ridge": 3.0,
+      "reused_model": true
+    },
+    {
+      "fold": 4,
+      "model": "Sigma",
+      "path": "/workspace/scratch/dcbaaebc0ba2/neuronal_clock_analysis/models/d2_BIC_main/fold4_Sigma.npz",
+      "sha256": "7f26134d4daa364163433a2e16eb6617e45fc511776cfc9ec31b06f44142466b",
+      "main_selected_ridge": 0.3,
+      "reused_model": false
+    }
+  ],
+  "control_version": 2,
+  "resume_policy": "atomic per-fold/model checkpoints with policy, source-model, feature and window signatures"
+}

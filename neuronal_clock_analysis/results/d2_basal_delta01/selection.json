@@ -1,0 +1,102 @@
+[
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 0,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 0,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 1,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 1,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 2,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 2,
+    "model": "Sigma",
+    "ridge": 0.003,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 3,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 3,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 4,
+    "model": "N",
+    "ridge": 3.0,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  },
+  {
+    "record": "BIC_recordings/d2_basal.mat",
+    "label": "d2_basal_delta01",
+    "fold": 4,
+    "model": "Sigma",
+    "ridge": 0.3,
+    "validation_mse": null,
+    "fit_seconds": 0.0,
+    "selection_rule": "reuse identical main fitted model"
+  }
+]

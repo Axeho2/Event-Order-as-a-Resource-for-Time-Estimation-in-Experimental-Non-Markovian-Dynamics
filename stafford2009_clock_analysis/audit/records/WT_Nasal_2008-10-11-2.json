@@ -1,0 +1,220 @@
+{
+  "record_id": "WT_Nasal_2008-10-11-2",
+  "filename": "Stafford2009_WT_37C_Nasal_2008-10-11-2.h5",
+  "genotype": "WT",
+  "region": "Nasal",
+  "date": "2008-10-11",
+  "session_on_date": 2,
+  "genotype_date_group": "WT_2008-10-11",
+  "biological_replication_unit": "unknown; file is recording unit, not proven independent animal/retina",
+  "temperature_C": 37,
+  "age_postnatal_days": 6.0,
+  "units": 409,
+  "spikes": 746122,
+  "record_start": 0.0079,
+  "record_stop": 5579.99965,
+  "duration": 5579.99175,
+  "summary_duration": 5580.0,
+  "sampling_frequency": 20000,
+  "sampling_resolution": 5e-05,
+  "sample_grid_max_error_samples": 1.4901161193847656e-08,
+  "total_rate_Hz": 133.71381776684527,
+  "min_unit_rate_Hz": 0.044802933624409035,
+  "median_unit_rate_Hz": 0.29534093845210435,
+  "max_unit_rate_Hz": 1.2648764220843158,
+  "unique_positions": 197,
+  "genotype_source": "filename; absent from HDF5 meta",
+  "boundary_source": "author-reader observable spike-range convention; acquisition boundaries unknown",
+  "sha256": "65d3240d062fff00059465a17dce696ca5326bf86fffb8c0d6f713113ea66d12",
+  "git_blob_sha1": "458facdaf2ba159e9d40ad2cd2635b6fa75a6c87",
+  "hdf5_keys": [
+    "array",
+    "epos",
+    "meta/age",
+    "meta/key",
+    "meta/species",
+    "names",
+    "sCount",
+    "spikes",
+    "summary/N",
+    "summary/duration",
+    "summary/frate",
+    "summary/totalspikes"
+  ],
+  "hdf5_meta": {
+    "age": [
+      6.0
+    ],
+    "key": [
+      "Stafford2009"
+    ],
+    "species": [
+      "mouse"
+    ]
+  },
+  "summary_duration_equals_ceil_spike_span": true,
+  "rounded_summary_rate_max_difference_Hz": 1.7412776192049506e-06,
+  "same_unit_isi_ms_quantiles": {
+    "0": 0.3,
+    "0.01": 3.15,
+    "0.1": 19.15,
+    "0.25": 44.55,
+    "0.5": 95.25,
+    "0.75": 221.8,
+    "0.9": 620.8,
+    "0.99": 71273.358,
+    "1": 393889.7
+  },
+  "same_unit_isi_lt_0p5ms_fraction": 0.0005444453831433809,
+  "same_unit_isi_lt_1ms_fraction": 0.0005444453831433809,
+  "same_unit_isi_lt_2ms_fraction": 0.003137936444718008,
+  "same_unit_isi_lt_3ms_fraction": 0.008783540048249125,
+  "zero_same_unit_isis": 0,
+  "duplicate_complete_unit_trains": [],
+  "tied_sample_groups": 14902,
+  "events_in_tied_samples": 30182,
+  "events_in_tied_samples_fraction": 0.04045182959355172,
+  "max_events_in_one_sample": 4,
+  "rates_by_window": {
+    "1": {
+      "bin_width_s": 1,
+      "complete_bins": 5579,
+      "rate_quantiles_Hz": {
+        "0": 0.0,
+        "0.01": 0.0,
+        "0.1": 1.0,
+        "0.25": 2.0,
+        "0.5": 27.0,
+        "0.75": 194.0,
+        "0.9": 422.0,
+        "0.99": 957.1000000000013,
+        "1": 1471.0
+      },
+      "zero_bin_fraction": 0.0833482702993368,
+      "count_Fano": 325.58301571399716,
+      "quarter_mean_rates_Hz": [
+        111.31397849462365,
+        119.42939068100358,
+        136.82078853046596,
+        167.19081779053084
+      ],
+      "last_first_quarter_rate_ratio": 1.5019750443885713
+    },
+    "10": {
+      "bin_width_s": 10,
+      "complete_bins": 557,
+      "rate_quantiles_Hz": {
+        "0": 0.2,
+        "0.01": 0.656,
+        "0.1": 1.7,
+        "0.25": 8.1,
+        "0.5": 75.1,
+        "0.75": 202.9,
+        "0.9": 373.70000000000005,
+        "0.99": 628.4759999999993,
+        "1": 855.1
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 1919.4672419005972,
+      "quarter_mean_rates_Hz": [
+        110.92214285714284,
+        119.85323741007193,
+        137.2841726618705,
+        167.34820143884892
+      ],
+      "last_first_quarter_rate_ratio": 1.5086996800483512
+    },
+    "30": {
+      "bin_width_s": 30,
+      "complete_bins": 185,
+      "rate_quantiles_Hz": {
+        "0": 1.4666666666666666,
+        "0.01": 1.6733333333333333,
+        "0.1": 14.540000000000003,
+        "0.25": 57.36666666666667,
+        "0.5": 130.56666666666666,
+        "0.75": 205.16666666666666,
+        "0.9": 261.4133333333333,
+        "0.99": 313.4946666666666,
+        "1": 330.6
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 1752.6122940599003,
+      "quarter_mean_rates_Hz": [
+        110.14822695035463,
+        120.7086956521739,
+        136.80869565217395,
+        168.10797101449276
+      ],
+      "last_first_quarter_rate_ratio": 1.526197703484246
+    },
+    "60": {
+      "bin_width_s": 60,
+      "complete_bins": 92,
+      "rate_quantiles_Hz": {
+        "0": 17.95,
+        "0.01": 53.697833333333335,
+        "0.1": 80.865,
+        "0.25": 108.125,
+        "0.5": 137.45,
+        "0.75": 162.79166666666669,
+        "0.9": 178.9766666666667,
+        "0.99": 208.02983333333344,
+        "1": 238.83333333333334
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 677.9730498948505,
+      "quarter_mean_rates_Hz": [
+        112.51086956521739,
+        117.76884057971014,
+        136.30942028985507,
+        166.4985507246377
+      ],
+      "last_first_quarter_rate_ratio": 1.4798441374424374
+    },
+    "120": {
+      "bin_width_s": 120,
+      "complete_bins": 46,
+      "rate_quantiles_Hz": {
+        "0": 71.725,
+        "0.01": 75.98125,
+        "0.1": 94.72916666666666,
+        "0.25": 109.09791666666666,
+        "0.5": 128.64583333333331,
+        "0.75": 153.81041666666667,
+        "0.9": 176.6375,
+        "0.99": 196.51749999999998,
+        "1": 199.45
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 891.2421192878123,
+      "quarter_mean_rates_Hz": [
+        111.1902777777778,
+        119.76111111111112,
+        139.60000000000002,
+        165.77196969696968
+      ],
+      "last_first_quarter_rate_ratio": 1.4908854713743727
+    }
+  },
+  "five_temporal_block_spikes": [
+    121348,
+    130167,
+    143308,
+    163200,
+    188099
+  ],
+  "five_temporal_block_rates_Hz": [
+    108.73492778909574,
+    116.637269221769,
+    128.41237623693618,
+    146.23677535007107,
+    168.5477402363543
+  ],
+  "adjacent_temporal_blocks_unit_fraction_JS_divergence_nats": [
+    0.009894566905887036,
+    0.004680111218119672,
+    0.014635542769882427,
+    0.00823361773122562
+  ]
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "file": "Beta2KO_Dorsal_2008-02-05-5.npz",
+    "event_count": 946402,
+    "units": 573,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Dorsal_2008-06-06-0.npz",
+    "event_count": 593909,
+    "units": 476,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Dorsal_2008-06-19-0.npz",
+    "event_count": 1019875,
+    "units": 678,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Nasal_2008-01-29-3.npz",
+    "event_count": 269571,
+    "units": 323,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Nasal_2008-06-28-0.npz",
+    "event_count": 573240,
+    "units": 251,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Nasal_2008-10-24-2.npz",
+    "event_count": 461452,
+    "units": 265,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Temporal_2008-01-29-4.npz",
+    "event_count": 781600,
+    "units": 490,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Temporal_2008-02-28-6.npz",
+    "event_count": 1576395,
+    "units": 1074,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Temporal_2008-02-29-4.npz",
+    "event_count": 2337610,
+    "units": 668,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Ventral_2008-02-05-4.npz",
+    "event_count": 403343,
+    "units": 322,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Ventral_2008-06-28-1.npz",
+    "event_count": 690963,
+    "units": 415,
+    "checks": "passed"
+  },
+  {
+    "file": "Beta2KO_Ventral_2008-10-24-0.npz",
+    "event_count": 637732,
+    "units": 363,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Dorsal_2008-02-08-0.npz",
+    "event_count": 176940,
+    "units": 110,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Dorsal_2008-06-27-0.npz",
+    "event_count": 570240,
+    "units": 193,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Dorsal_2008-10-11-0.npz",
+    "event_count": 864412,
+    "units": 477,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Dorsal_2008-10-11-3.npz",
+    "event_count": 820512,
+    "units": 434,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Nasal_2008-05-08-0.npz",
+    "event_count": 654969,
+    "units": 459,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Nasal_2008-05-08-1.npz",
+    "event_count": 733034,
+    "units": 313,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Nasal_2008-05-08-2.npz",
+    "event_count": 710676,
+    "units": 292,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Nasal_2008-10-11-2.npz",
+    "event_count": 746122,
+    "units": 409,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Nasal_2008-10-13-2.npz",
+    "event_count": 872460,
+    "units": 410,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Temporal_2008-06-27-2.npz",
+    "event_count": 545795,
+    "units": 225,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Temporal_2008-10-10-1.npz",
+    "event_count": 700401,
+    "units": 385,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Temporal_2008-10-13-1.npz",
+    "event_count": 824392,
+    "units": 407,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Temporal_2008-10-16-0.npz",
+    "event_count": 456702,
+    "units": 236,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Ventral_2008-02-05-2.npz",
+    "event_count": 311243,
+    "units": 258,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Ventral_2008-10-11-1.npz",
+    "event_count": 414797,
+    "units": 181,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Ventral_2008-10-13-0.npz",
+    "event_count": 503211,
+    "units": 238,
+    "checks": "passed"
+  },
+  {
+    "file": "WT_Ventral_2008-10-16-2.npz",
+    "event_count": 591166,
+    "units": 293,
+    "checks": "passed"
+  }
+]

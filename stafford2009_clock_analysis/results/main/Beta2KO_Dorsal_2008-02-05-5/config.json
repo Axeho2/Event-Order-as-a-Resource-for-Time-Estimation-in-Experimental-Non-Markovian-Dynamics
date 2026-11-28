@@ -1,0 +1,46 @@
+{
+  "protocol": {
+    "version": "stafford_clock_v1",
+    "durations": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0
+    ],
+    "ridges": [
+      0.003,
+      0.03,
+      0.3,
+      3.0,
+      30.0,
+      300.0,
+      3000.0
+    ],
+    "n_blocks": 5,
+    "guard_seconds": 60.0,
+    "bootstrap_block_seconds": 120.0,
+    "bootstrap_replicates": 1500,
+    "cap_per_block_per_duration": 1200,
+    "response_delta": 0.2,
+    "window_seed": 214,
+    "tie_seed": 20261126,
+    "feature_seed": 18273,
+    "feature_family": "all unit counts/sqrt/log1p; static retinal geometry; count nonlinearities and permutation expectations; 534 centered order statistics",
+    "objective": "equal-duration-weight within-duration variance with standardized ridge and exact empirical mean calibration",
+    "selection": "equal-duration-weight validation absolute MSE; no test data for model selection",
+    "split": "five contiguous temporal blocks; test=k, validation=(k+1)%5, training=other3; all blocks trimmed60s perend",
+    "data_scope": "all29publicStafford2009records; allprovidedunits; no rate filter; no emptywindow exclusion",
+    "interval": "first-to-last observed spike as documented usable interval; unknown acquisition exposure outside that interval",
+    "notes": "Protocol set before fitting any Stafford2009 clock. Same estimator across all durations in each fold. Timestamps and duration labels used only for calibration/splitting/evaluation, not inference."
+  },
+  "record_id": "Beta2KO_Dorsal_2008-02-05-5",
+  "run": "main",
+  "signature_hash": "c1865da9ac48474c1a314d395be3916790748a9d4a9c05eac0fc4aa309091d39",
+  "n_count_features": 2771,
+  "n_order_features": 534,
+  "n_units": 573,
+  "shuffle": false,
+  "tie_seed": 20261126
+}

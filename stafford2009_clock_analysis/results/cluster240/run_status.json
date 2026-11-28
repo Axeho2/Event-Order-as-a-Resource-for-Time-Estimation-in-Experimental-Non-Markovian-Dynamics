@@ -1,0 +1,353 @@
+{
+  "started_utc": "2026-11-26T08:42:13.082749+00:00",
+  "allow_partial": false,
+  "expected_records": 29,
+  "method": {
+    "cluster_seconds": 240.0,
+    "bootstrap_replicates": 1500,
+    "protocol": {
+      "version": "stafford_clock_v1",
+      "durations": [
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+      ],
+      "ridges": [
+        0.003,
+        0.03,
+        0.3,
+        3.0,
+        30.0,
+        300.0,
+        3000.0
+      ],
+      "n_blocks": 5,
+      "guard_seconds": 60.0,
+      "bootstrap_block_seconds": 120.0,
+      "bootstrap_replicates": 1500,
+      "cap_per_block_per_duration": 1200,
+      "response_delta": 0.2,
+      "window_seed": 214,
+      "tie_seed": 20261126,
+      "feature_seed": 18273,
+      "feature_family": "all unit counts/sqrt/log1p; static retinal geometry; count nonlinearities and permutation expectations; 534 centered order statistics",
+      "objective": "equal-duration-weight within-duration variance with standardized ridge and exact empirical mean calibration",
+      "selection": "equal-duration-weight validation absolute MSE; no test data for model selection",
+      "split": "five contiguous temporal blocks; test=k, validation=(k+1)%5, training=other3; all blocks trimmed60s perend",
+      "data_scope": "all29publicStafford2009records; allprovidedunits; no rate filter; no emptywindow exclusion",
+      "interval": "first-to-last observed spike as documented usable interval; unknown acquisition exposure outside that interval",
+      "notes": "Protocol set before fitting any Stafford2009 clock. Same estimator across all durations in each fold. Timestamps and duration labels used only for calibration/splitting/evaluation, not inference."
+    },
+    "core_source_sha256": "8ebf09312f36d91a1e19c5dc0ab710bebbdbd740963e2c9c81fd854c9eb8875b",
+    "sensitivity_source_sha256": "89ee69038d022e8b9b1548b764d5c0c111c3fd6e6e0a12a72f6e476035fdc769"
+  },
+  "records": [
+    {
+      "record_id": "Beta2KO_Dorsal_2008-02-05-5",
+      "source": "results/main/Beta2KO_Dorsal_2008-02-05-5/predictions.csv.gz",
+      "status": "complete",
+      "rows": 58920,
+      "source_sha256": "522e4cebb1512417757104443a65d3b5189c5889e506b454aeff69980f3f3eca",
+      "source_size": 1495507,
+      "source_mtime_ns": 1795681626028841932,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Dorsal_2008-06-06-0",
+      "source": "results/main/Beta2KO_Dorsal_2008-06-06-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 80460,
+      "source_sha256": "5c46594db8fdaa4213e19811ea5b8a25187c0ccbafb0b8f5f10875ac68a9a98d",
+      "source_size": 2018861,
+      "source_mtime_ns": 1795681776779884806,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Dorsal_2008-06-19-0",
+      "source": "results/main/Beta2KO_Dorsal_2008-06-19-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 85320,
+      "source_sha256": "21c54d381625557d92870dcfc4eb2f5d3c5c7d6c22662fc219474760aede7906",
+      "source_size": 2187167,
+      "source_mtime_ns": 1795681448313244300,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Nasal_2008-01-29-3",
+      "source": "results/main/Beta2KO_Nasal_2008-01-29-3/predictions.csv.gz",
+      "status": "complete",
+      "rows": 53040,
+      "source_sha256": "2cc2e1c2733488503d20d7d57fd7aad38ff262b383ef7bb33b1fa7a9e16d0458",
+      "source_size": 1548587,
+      "source_mtime_ns": 1795682100643089321,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Nasal_2008-06-28-0",
+      "source": "results/main/Beta2KO_Nasal_2008-06-28-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 88200,
+      "source_sha256": "7931b64e60d5d6f84b802f04eb2e66e20ccc28b5979434e2b4d970a48bfc4db1",
+      "source_size": 2601380,
+      "source_mtime_ns": 1795682304699763033,
+      "reused": false,
+      "seconds": 0.17303493899999012
+    },
+    {
+      "record_id": "Beta2KO_Nasal_2008-10-24-2",
+      "source": "results/main/Beta2KO_Nasal_2008-10-24-2/predictions.csv.gz",
+      "status": "complete",
+      "rows": 82350,
+      "source_sha256": "e269930646f24b4e7645ea2724ca5776886b1873c92b66a2df3d7248f791491f",
+      "source_size": 2403609,
+      "source_mtime_ns": 1795682274251071463,
+      "reused": false,
+      "seconds": 0.1485378720008157
+    },
+    {
+      "record_id": "Beta2KO_Temporal_2008-01-29-4",
+      "source": "results/main/Beta2KO_Temporal_2008-01-29-4/predictions.csv.gz",
+      "status": "complete",
+      "rows": 58920,
+      "source_sha256": "7bac6472fd6bfbb6370d3a5f32f964de6f49d8dffef36b98bd8e6fa21d9a361d",
+      "source_size": 1497310,
+      "source_mtime_ns": 1795681663685584430,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Temporal_2008-02-28-6",
+      "source": "results/main/Beta2KO_Temporal_2008-02-28-6/predictions.csv.gz",
+      "status": "complete",
+      "rows": 66840,
+      "source_sha256": "824eadd6d2b284d970a3c837c0cdae4934754bb26d77a6250ee606e3c1c2c862",
+      "source_size": 1721407,
+      "source_mtime_ns": 1795681503634477879,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Temporal_2008-02-29-4",
+      "source": "results/main/Beta2KO_Temporal_2008-02-29-4/predictions.csv.gz",
+      "status": "complete",
+      "rows": 90180,
+      "source_sha256": "8421a9ba7a8e0183d57bb7f0d25996afef929e718fd7beb394f44d3914d8caa6",
+      "source_size": 2357909,
+      "source_mtime_ns": 1795681463185574343,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Ventral_2008-02-05-4",
+      "source": "results/main/Beta2KO_Ventral_2008-02-05-4/predictions.csv.gz",
+      "status": "complete",
+      "rows": 47070,
+      "source_sha256": "6f5073564b128c8882f95a1a788d279b76078f1aedd45307ea3311fe55c6909b",
+      "source_size": 1409257,
+      "source_mtime_ns": 1795682115307434321,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Ventral_2008-06-28-1",
+      "source": "results/main/Beta2KO_Ventral_2008-06-28-1/predictions.csv.gz",
+      "status": "complete",
+      "rows": 91620,
+      "source_sha256": "79d242d85a145f7af364f3915f6f214811b36adabfdae96a254c5796f3b66001",
+      "source_size": 2699811,
+      "source_mtime_ns": 1795681908834650311,
+      "reused": true
+    },
+    {
+      "record_id": "Beta2KO_Ventral_2008-10-24-0",
+      "source": "results/main/Beta2KO_Ventral_2008-10-24-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 82350,
+      "source_sha256": "10357592f50e47694213b6b804b8769a2fbfdf66fb1e2502302a63a90e22e7ce",
+      "source_size": 2467386,
+      "source_mtime_ns": 1795682059302112835,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Dorsal_2008-02-08-0",
+      "source": "results/main/WT_Dorsal_2008-02-08-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 58830,
+      "source_sha256": "113f73f2f147c0eb5227772a6f296e4be3e1843de938e5f43b3909f3e0290028",
+      "source_size": 1249455,
+      "source_mtime_ns": 1795682455819138188,
+      "reused": false,
+      "seconds": 0.1133791639986157
+    },
+    {
+      "record_id": "WT_Dorsal_2008-06-27-0",
+      "source": "results/main/WT_Dorsal_2008-06-27-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 99810,
+      "source_sha256": "2031b3f37d9102fde671eb3787d4774caf9ff5a30e126176f97e0c2106599b33",
+      "source_size": 2614693,
+      "source_mtime_ns": 1795682402613963817,
+      "reused": false,
+      "seconds": 0.16890850300114835
+    },
+    {
+      "record_id": "WT_Dorsal_2008-10-11-0",
+      "source": "results/main/WT_Dorsal_2008-10-11-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 99810,
+      "source_sha256": "615a94dd14c89b214574243c0216c05bcc18e158c7d3dce58465171943cfa7ee",
+      "source_size": 2030996,
+      "source_mtime_ns": 1795681723154780042,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Dorsal_2008-10-11-3",
+      "source": "results/main/WT_Dorsal_2008-10-11-3/predictions.csv.gz",
+      "status": "complete",
+      "rows": 82350,
+      "source_sha256": "528a091a0e3ffc4af58868572be61b9a1a863095b442f3413b0ca83d5f8179f8",
+      "source_size": 2108720,
+      "source_mtime_ns": 1795681846205341582,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Nasal_2008-05-08-0",
+      "source": "results/main/WT_Nasal_2008-05-08-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 88200,
+      "source_sha256": "48bd46fa0a7b49d3703b22ce3fdb32b100c5d62e04df557321eac73088efbf22",
+      "source_size": 1802883,
+      "source_mtime_ns": 1795681791976201664,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Nasal_2008-05-08-1",
+      "source": "results/main/WT_Nasal_2008-05-08-1/predictions.csv.gz",
+      "status": "complete",
+      "rows": 82350,
+      "source_sha256": "0576844738b0c21e0d1d7b7a050231b5573f96fe02182134b76126e61f8ad5aa",
+      "source_size": 2239454,
+      "source_mtime_ns": 1795682182282935629,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Nasal_2008-05-08-2",
+      "source": "results/main/WT_Nasal_2008-05-08-2/predictions.csv.gz",
+      "status": "complete",
+      "rows": 93210,
+      "source_sha256": "3a4a3b850fac27c9dc1a2baec96996d16033c90739964102df93ef3f05c52d91",
+      "source_size": 2359948,
+      "source_mtime_ns": 1795682205985533640,
+      "reused": false,
+      "seconds": 0.18546688000060385
+    },
+    {
+      "record_id": "WT_Nasal_2008-10-11-2",
+      "source": "results/main/WT_Nasal_2008-10-11-2/predictions.csv.gz",
+      "status": "complete",
+      "rows": 84120,
+      "source_sha256": "23cf7046aafc871e79b80d4f7c2d2cbbbd888a09df1e627448370815bcab580f",
+      "source_size": 2216061,
+      "source_mtime_ns": 1795681950767557424,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Nasal_2008-10-13-2",
+      "source": "results/main/WT_Nasal_2008-10-13-2/predictions.csv.gz",
+      "status": "complete",
+      "rows": 99810,
+      "source_sha256": "07475e675d680fbf2032558f8d96fb9efb97693013ba3ee3d7c57493713d63c0",
+      "source_size": 2489415,
+      "source_mtime_ns": 1795681905702583891,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Temporal_2008-06-27-2",
+      "source": "results/main/WT_Temporal_2008-06-27-2/predictions.csv.gz",
+      "status": "complete",
+      "rows": 84390,
+      "source_sha256": "f5e3f475698e65246e8a4975e5aecc491472c733e9e31a8334df7baa02885572",
+      "source_size": 2152845,
+      "source_mtime_ns": 1795682398837879326,
+      "reused": false,
+      "seconds": 0.15013549600007536
+    },
+    {
+      "record_id": "WT_Temporal_2008-10-10-1",
+      "source": "results/main/WT_Temporal_2008-10-10-1/predictions.csv.gz",
+      "status": "complete",
+      "rows": 93060,
+      "source_sha256": "ec82348518999a7f11bcde5c2491e3bfb7145c5c118bece5699377d9991ee6ed",
+      "source_size": 2177752,
+      "source_mtime_ns": 1795682026565192097,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Temporal_2008-10-13-1",
+      "source": "results/main/WT_Temporal_2008-10-13-1/predictions.csv.gz",
+      "status": "complete",
+      "rows": 99810,
+      "source_sha256": "5b8d5e6587ca5f8af40834333206c4926fb75715d3cbad95f8f214e571afe7b4",
+      "source_size": 2502773,
+      "source_mtime_ns": 1795682014864940046,
+      "reused": true
+    },
+    {
+      "record_id": "WT_Temporal_2008-10-16-0",
+      "source": "results/main/WT_Temporal_2008-10-16-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 82320,
+      "source_sha256": "ae4749185d61262529cbfa1908078f97115e72b6fe754d8cba042d911f95c6b3",
+      "source_size": 2161843,
+      "source_mtime_ns": 1795682367205171094,
+      "reused": false,
+      "seconds": 0.13164499499907834
+    },
+    {
+      "record_id": "WT_Ventral_2008-02-05-2",
+      "source": "results/main/WT_Ventral_2008-02-05-2/predictions.csv.gz",
+      "status": "complete",
+      "rows": 35250,
+      "source_sha256": "c1a0c25e228c73c7f4b717eab74f501feada2953d12369c53905703c6d718211",
+      "source_size": 955309,
+      "source_mtime_ns": 1795682263354828010,
+      "reused": false,
+      "seconds": 0.08157387400024163
+    },
+    {
+      "record_id": "WT_Ventral_2008-10-11-1",
+      "source": "results/main/WT_Ventral_2008-10-11-1/predictions.csv.gz",
+      "status": "complete",
+      "rows": 99810,
+      "source_sha256": "7e5612342b972fc0168b707e0babb3ef240cd49b7f56fe3f4dfbf430bc3a5af2",
+      "source_size": 2407846,
+      "source_mtime_ns": 1795682441062814801,
+      "reused": false,
+      "seconds": 0.15115719599998556
+    },
+    {
+      "record_id": "WT_Ventral_2008-10-13-0",
+      "source": "results/main/WT_Ventral_2008-10-13-0/predictions.csv.gz",
+      "status": "complete",
+      "rows": 97920,
+      "source_sha256": "427ae4b7b338792fbc4b0bf74539b99b51b2134f0e4c6f4e2a161e2b3bb6b2f1",
+      "source_size": 2359734,
+      "source_mtime_ns": 1795682321044131385,
+      "reused": false,
+      "seconds": 0.15680205700118677
+    },
+    {
+      "record_id": "WT_Ventral_2008-10-16-2",
+      "source": "results/main/WT_Ventral_2008-10-16-2/predictions.csv.gz",
+      "status": "complete",
+      "rows": 82350,
+      "source_sha256": "45ee341daa9370eec9bedab3b67a074e131a384f96e95245a1b13f04d73d8575",
+      "source_size": 2064216,
+      "source_mtime_ns": 1795682186797104481,
+      "reused": false,
+      "seconds": 0.13772273200083873
+    }
+  ],
+  "complete_records": 29,
+  "status": "complete",
+  "finished_utc": "2026-11-26T08:42:15.814814+00:00"
+}

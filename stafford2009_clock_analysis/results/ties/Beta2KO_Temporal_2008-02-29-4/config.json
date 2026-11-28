@@ -1,0 +1,8 @@
+{
+  "record_id": "Beta2KO_Temporal_2008-02-29-4",
+  "run": "ties",
+  "delta": 0.2,
+  "tie_seed": 20261127,
+  "signature_hash": "ef4e185af10f96549436b6baed5a6e1d781b6ccef1c9776f131b24593f38f792",
+  "models": "original main-analysis held-out models; no refitting"
+}

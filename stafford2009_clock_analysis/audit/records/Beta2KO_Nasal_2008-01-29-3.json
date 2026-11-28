@@ -1,0 +1,220 @@
+{
+  "record_id": "Beta2KO_Nasal_2008-01-29-3",
+  "filename": "Stafford2009_Beta2KO_37C_Nasal_2008-01-29-3.h5",
+  "genotype": "Beta2KO",
+  "region": "Nasal",
+  "date": "2008-01-29",
+  "session_on_date": 3,
+  "genotype_date_group": "Beta2KO_2008-01-29",
+  "biological_replication_unit": "unknown; file is recording unit, not proven independent animal/retina",
+  "temperature_C": 37,
+  "age_postnatal_days": 6.0,
+  "units": 323,
+  "spikes": 269571,
+  "record_start": 0.0363,
+  "record_stop": 3299.98665,
+  "duration": 3299.95035,
+  "summary_duration": 3300.0,
+  "sampling_frequency": 20000,
+  "sampling_resolution": 5e-05,
+  "sample_grid_max_error_samples": 7.450580596923828e-09,
+  "total_rate_Hz": 81.68941087249995,
+  "min_unit_rate_Hz": 0.0015151743116377492,
+  "median_unit_rate_Hz": 0.18424519629515032,
+  "max_unit_rate_Hz": 1.1178956071263315,
+  "unique_positions": 198,
+  "genotype_source": "filename; absent from HDF5 meta",
+  "boundary_source": "author-reader observable spike-range convention; acquisition boundaries unknown",
+  "sha256": "2b4eb2ec4c2d5c0f878bb8358cdf217b5b3a48ad18addab9bb9b588a67ccfd22",
+  "git_blob_sha1": "fe8d96c1c4aa0ab701a194ecc314ca660ddde84b",
+  "hdf5_keys": [
+    "array",
+    "epos",
+    "meta/age",
+    "meta/key",
+    "meta/species",
+    "names",
+    "sCount",
+    "spikes",
+    "summary/N",
+    "summary/duration",
+    "summary/frate",
+    "summary/totalspikes"
+  ],
+  "hdf5_meta": {
+    "age": [
+      6.0
+    ],
+    "key": [
+      "Stafford2009"
+    ],
+    "species": [
+      "mouse"
+    ]
+  },
+  "summary_duration_equals_ceil_spike_span": true,
+  "rounded_summary_rate_max_difference_Hz": 1.660712633144712e-05,
+  "same_unit_isi_ms_quantiles": {
+    "0": 0.3,
+    "0.01": 6.9,
+    "0.1": 26.35,
+    "0.25": 63.95,
+    "0.5": 194.4,
+    "0.75": 910.15,
+    "0.9": 8705.340000000006,
+    "0.99": 55734.65349999952,
+    "1": 2049216.45
+  },
+  "same_unit_isi_lt_0p5ms_fraction": 0.00026741145709531733,
+  "same_unit_isi_lt_1ms_fraction": 0.00026741145709531733,
+  "same_unit_isi_lt_2ms_fraction": 0.0008579450915141431,
+  "same_unit_isi_lt_3ms_fraction": 0.0021207214166864747,
+  "zero_same_unit_isis": 0,
+  "duplicate_complete_unit_trains": [],
+  "tied_sample_groups": 2068,
+  "events_in_tied_samples": 4158,
+  "events_in_tied_samples_fraction": 0.015424507829106246,
+  "max_events_in_one_sample": 3,
+  "rates_by_window": {
+    "1": {
+      "bin_width_s": 1,
+      "complete_bins": 3299,
+      "rate_quantiles_Hz": {
+        "0": 0.0,
+        "0.01": 4.0,
+        "0.1": 14.0,
+        "0.25": 27.0,
+        "0.5": 53.0,
+        "0.75": 96.0,
+        "0.9": 165.0,
+        "0.99": 454.1399999999999,
+        "1": 1604.0
+      },
+      "zero_bin_fraction": 0.0009093664746892998,
+      "count_Fano": 154.23357465633518,
+      "quarter_mean_rates_Hz": [
+        77.33818181818182,
+        82.11272727272727,
+        85.82787878787879,
+        81.52063106796116
+      ],
+      "last_first_quarter_rate_ratio": 1.0540800048753676
+    },
+    "10": {
+      "bin_width_s": 10,
+      "complete_bins": 329,
+      "rate_quantiles_Hz": {
+        "0": 14.4,
+        "0.01": 20.896,
+        "0.1": 36.78,
+        "0.25": 49.1,
+        "0.5": 65.2,
+        "0.75": 93.7,
+        "0.9": 131.2,
+        "0.99": 457.5199999999895,
+        "1": 829.4
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 706.4274948444539,
+      "quarter_mean_rates_Hz": [
+        77.12771084337349,
+        82.35487804878048,
+        85.87317073170732,
+        81.74634146341464
+      ],
+      "last_first_quarter_rate_ratio": 1.0598828951298762
+    },
+    "30": {
+      "bin_width_s": 30,
+      "complete_bins": 109,
+      "rate_quantiles_Hz": {
+        "0": 25.866666666666667,
+        "0.01": 33.757333333333335,
+        "0.1": 46.78,
+        "0.25": 58.06666666666667,
+        "0.5": 77.16666666666667,
+        "0.75": 91.86666666666666,
+        "0.9": 105.32666666666668,
+        "0.99": 269.7653333333334,
+        "1": 332.3333333333333
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 656.7193215233732,
+      "quarter_mean_rates_Hz": [
+        76.73928571428573,
+        82.82222222222221,
+        84.6432098765432,
+        83.420987654321
+      ],
+      "last_first_quarter_rate_ratio": 1.0870701607115871
+    },
+    "60": {
+      "bin_width_s": 60,
+      "complete_bins": 54,
+      "rate_quantiles_Hz": {
+        "0": 42.06666666666667,
+        "0.01": 42.78216666666667,
+        "0.1": 61.281666666666666,
+        "0.25": 66.79166666666667,
+        "0.5": 77.90833333333333,
+        "0.75": 85.60833333333333,
+        "0.9": 99.86666666666667,
+        "0.99": 183.55283333333333,
+        "1": 185.41666666666666
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 588.8422423977023,
+      "quarter_mean_rates_Hz": [
+        76.73928571428573,
+        83.58690476190476,
+        83.88974358974359,
+        82.73461538461538
+      ],
+      "last_first_quarter_rate_ratio": 1.078125950932764
+    },
+    "120": {
+      "bin_width_s": 120,
+      "complete_bins": 27,
+      "rate_quantiles_Hz": {
+        "0": 52.9,
+        "0.01": 53.9465,
+        "0.1": 61.95333333333333,
+        "0.25": 69.65416666666667,
+        "0.5": 81.225,
+        "0.75": 84.56666666666666,
+        "0.9": 107.66666666666673,
+        "0.99": 130.1275,
+        "1": 130.875
+      },
+      "zero_bin_fraction": 0.0,
+      "count_Fano": 546.7887996974796,
+      "quarter_mean_rates_Hz": [
+        76.73928571428571,
+        83.58690476190476,
+        84.50357142857142,
+        81.92222222222222
+      ],
+      "last_first_quarter_rate_ratio": 1.0675395458752837
+    }
+  },
+  "five_temporal_block_spikes": [
+    54885,
+    48805,
+    51547,
+    59248,
+    55086
+  ],
+  "five_temporal_block_rates_Hz": [
+    83.16034209423786,
+    73.94808227948035,
+    78.10269024199106,
+    89.77104761591336,
+    83.46489213087705
+  ],
+  "adjacent_temporal_blocks_unit_fraction_JS_divergence_nats": [
+    0.044063934057210624,
+    0.03201235787508655,
+    0.030110575571132253,
+    0.02389500806303274
+  ]
+}

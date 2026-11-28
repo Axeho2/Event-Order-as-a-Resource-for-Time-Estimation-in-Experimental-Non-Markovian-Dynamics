@@ -1,0 +1,298 @@
+{
+  "repository": "https://github.com/sje30/waverepo.git",
+  "commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+  "retrieved_utc": "2026-11-26T08:14:49.352211+00:00",
+  "method": "shallow sparse git checkout; public API was rate limited",
+  "files": [
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Dorsal_2008-02-05-5.h5",
+      "git_blob_sha1": "af014afe9fce2c69947030c2ccd885f9f63b24c8",
+      "size_bytes": 4263568,
+      "filename": "Stafford2009_Beta2KO_37C_Dorsal_2008-02-05-5.h5",
+      "sha256": "c9f29103295a2c0b34939c2ec74d5614a9b1b539b7727abe26568a4021ccf86b",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Dorsal_2008-02-05-5.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Dorsal_2008-06-06-0.h5",
+      "git_blob_sha1": "368d5d6bee981fb4f186b35cba8d917e41cc1327",
+      "size_bytes": 2739196,
+      "filename": "Stafford2009_Beta2KO_37C_Dorsal_2008-06-06-0.h5",
+      "sha256": "35bf99031663fdf91fcc6152172514b03ec9d4f30b82c056ebbc1f6deb43a078",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Dorsal_2008-06-06-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Dorsal_2008-06-19-0.h5",
+      "git_blob_sha1": "aa5ea06f9babd6d33e990fd8a83d80c2c723826b",
+      "size_bytes": 4623240,
+      "filename": "Stafford2009_Beta2KO_37C_Dorsal_2008-06-19-0.h5",
+      "sha256": "3b933e6a552ca4ea53a3820a1efd22ed8c2ba66529c23286fdf9cc1eb235da11",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Dorsal_2008-06-19-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Nasal_2008-01-29-3.h5",
+      "git_blob_sha1": "fe8d96c1c4aa0ab701a194ecc314ca660ddde84b",
+      "size_bytes": 1263525,
+      "filename": "Stafford2009_Beta2KO_37C_Nasal_2008-01-29-3.h5",
+      "sha256": "2b4eb2ec4c2d5c0f878bb8358cdf217b5b3a48ad18addab9bb9b588a67ccfd22",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Nasal_2008-01-29-3.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Nasal_2008-06-28-0.h5",
+      "git_blob_sha1": "2fc35c0b43e0a32c6c91608b96382b7c08b4160d",
+      "size_bytes": 2626844,
+      "filename": "Stafford2009_Beta2KO_37C_Nasal_2008-06-28-0.h5",
+      "sha256": "96fc39d00fa2854d4253ac97c2f0fc040fe935328eeaf29f975fa38cc3014a0c",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Nasal_2008-06-28-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Nasal_2008-10-24-2.h5",
+      "git_blob_sha1": "35d183766b66ab6cdea657edad26aeec3797ddcc",
+      "size_bytes": 2120274,
+      "filename": "Stafford2009_Beta2KO_37C_Nasal_2008-10-24-2.h5",
+      "sha256": "778a5067fa91f1dde5dd986f1bd0706e9c7255d26372650d5e157a9830bcae5d",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Nasal_2008-10-24-2.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Temporal_2008-01-29-4.h5",
+      "git_blob_sha1": "27e8d379b8689331322a162b7e0953e7e563bb5b",
+      "size_bytes": 3523530,
+      "filename": "Stafford2009_Beta2KO_37C_Temporal_2008-01-29-4.h5",
+      "sha256": "fbbbd167d73253518dd22520a527349cb03d0d8d0973dcc1318bca1dfcc10d21",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Temporal_2008-01-29-4.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Temporal_2008-02-28-6.h5",
+      "git_blob_sha1": "ebc3aebba74f1e1aac218cd4cf47cc7ab0a6ca4d",
+      "size_bytes": 7303807,
+      "filename": "Stafford2009_Beta2KO_37C_Temporal_2008-02-28-6.h5",
+      "sha256": "58b411022b34705dcd51338ba6cb2db4af285d91373327b6a794ab1d6bd9fb3d",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Temporal_2008-02-28-6.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Temporal_2008-02-29-4.h5",
+      "git_blob_sha1": "62f16d4cc445f7ed42aa6472152a02736eb7dfce",
+      "size_bytes": 10400825,
+      "filename": "Stafford2009_Beta2KO_37C_Temporal_2008-02-29-4.h5",
+      "sha256": "ca547ce50ffae0486de25fa3e9aaa544a5303b865a8c7340ea74f68963263598",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Temporal_2008-02-29-4.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Ventral_2008-02-05-4.h5",
+      "git_blob_sha1": "05d3135dae5ac6f0227754cae6a8d09a08985e5e",
+      "size_bytes": 1858902,
+      "filename": "Stafford2009_Beta2KO_37C_Ventral_2008-02-05-4.h5",
+      "sha256": "b8c44196cd30adff103a82e4cb12bbcfde0ba7ebe4563b6f870fa503c5db9de9",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Ventral_2008-02-05-4.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Ventral_2008-06-28-1.h5",
+      "git_blob_sha1": "1484651bfbe622eb6b02ff28523ebd354005d51c",
+      "size_bytes": 3140490,
+      "filename": "Stafford2009_Beta2KO_37C_Ventral_2008-06-28-1.h5",
+      "sha256": "10ca6e9aaabd938de9e2ffeafacadb9802bb03b088dd14b948081d1c20df741c",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Ventral_2008-06-28-1.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Ventral_2008-10-24-0.h5",
+      "git_blob_sha1": "dfe73e006e6910550c099b8dda3d2829d9ab3012",
+      "size_bytes": 2950275,
+      "filename": "Stafford2009_Beta2KO_37C_Ventral_2008-10-24-0.h5",
+      "sha256": "1c00c82814a4939a12e809cb2853f1cf66912c0a96235a1ad5d9e837519d9294",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_Beta2KO_37C_Ventral_2008-10-24-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-02-08-0.h5",
+      "git_blob_sha1": "6c65938aef835f3c8bf017a9db94469e6099b4df",
+      "size_bytes": 795204,
+      "filename": "Stafford2009_WT_37C_Dorsal_2008-02-08-0.h5",
+      "sha256": "eff70412e039e57b2f617a7c1d6ba31ce4b507f33f43abdb159e15f37314915a",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-02-08-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-06-27-0.h5",
+      "git_blob_sha1": "b9fa754a41871bdde0d74c242bcdeb1bd8fee029",
+      "size_bytes": 2492770,
+      "filename": "Stafford2009_WT_37C_Dorsal_2008-06-27-0.h5",
+      "sha256": "36e6cd3ee36a68ab68293c0ffb7a6305933c104fd4b05b2c537502e88e093a20",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-06-27-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-10-11-0.h5",
+      "git_blob_sha1": "75150312ba0a91e66b4b4f696e948d5be32e8508",
+      "size_bytes": 3853250,
+      "filename": "Stafford2009_WT_37C_Dorsal_2008-10-11-0.h5",
+      "sha256": "d144cb110cee01ad08648a8655bc09c224a073d1c6dc9f6232c6a1826905ecdd",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-10-11-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-10-11-3.h5",
+      "git_blob_sha1": "17e7f21f9c520333627df10c1fbe41d967460ee8",
+      "size_bytes": 3632962,
+      "filename": "Stafford2009_WT_37C_Dorsal_2008-10-11-3.h5",
+      "sha256": "a8e5788ea56160732114189ca264e18723e77714e8f3400d6002892096f6762b",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Dorsal_2008-10-11-3.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-05-08-0.h5",
+      "git_blob_sha1": "263a7bb2b2d4c7c1c7ca82ec42c021c6198e1342",
+      "size_bytes": 2959930,
+      "filename": "Stafford2009_WT_37C_Nasal_2008-05-08-0.h5",
+      "sha256": "018cadb58419405ce3a908d1085c8c1f1ee138e374df8369d7faca68932a347b",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-05-08-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-05-08-1.h5",
+      "git_blob_sha1": "32673843b89d13916be3daf2c646d23b2672309a",
+      "size_bytes": 3239661,
+      "filename": "Stafford2009_WT_37C_Nasal_2008-05-08-1.h5",
+      "sha256": "467f2414c112a09ef5362f75894e408521c9902e6b1da0032aec45374f29301c",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-05-08-1.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-05-08-2.h5",
+      "git_blob_sha1": "beb57463f25b812048fbfa2a084c365e8c28635c",
+      "size_bytes": 3144712,
+      "filename": "Stafford2009_WT_37C_Nasal_2008-05-08-2.h5",
+      "sha256": "a0a4fbe1ace17aae25a4557c369bcbc21ad3c0fbadb3bc054e0134beb9d211c3",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-05-08-2.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-10-11-2.h5",
+      "git_blob_sha1": "458facdaf2ba159e9d40ad2cd2635b6fa75a6c87",
+      "size_bytes": 3324416,
+      "filename": "Stafford2009_WT_37C_Nasal_2008-10-11-2.h5",
+      "sha256": "65d3240d062fff00059465a17dce696ca5326bf86fffb8c0d6f713113ea66d12",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-10-11-2.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-10-13-2.h5",
+      "git_blob_sha1": "5c5066cca9accc54bb16b8b0cd17996ba83283fc",
+      "size_bytes": 3844866,
+      "filename": "Stafford2009_WT_37C_Nasal_2008-10-13-2.h5",
+      "sha256": "03c5a089222197178132b41b46ab22097f8921ed13b424da30c4af56b5e3367b",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Nasal_2008-10-13-2.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-06-27-2.h5",
+      "git_blob_sha1": "87c13d689ab916d925a349d521a0910bfb9f5441",
+      "size_bytes": 2386994,
+      "filename": "Stafford2009_WT_37C_Temporal_2008-06-27-2.h5",
+      "sha256": "960f8a3373f70d45bdda6607031cb1420f0a9d0a052f4d1e114cdd1b7c6ed903",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-06-27-2.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-10-10-1.h5",
+      "git_blob_sha1": "a4e1a0bc68ceb410dc2172dadf4eac250d9b0aed",
+      "size_bytes": 3107191,
+      "filename": "Stafford2009_WT_37C_Temporal_2008-10-10-1.h5",
+      "sha256": "919514ae3c6e64aa61e6a0354106fdd90b8d43603a2019018711a78db45492f2",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-10-10-1.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-10-13-1.h5",
+      "git_blob_sha1": "6e5ec4511ce0391e424e27994f37866dec5e0076",
+      "size_bytes": 3671661,
+      "filename": "Stafford2009_WT_37C_Temporal_2008-10-13-1.h5",
+      "sha256": "af4bcc7ef7976ad760a5511df0be52e00521c3c42b245696636f2673864f5691",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-10-13-1.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-10-16-0.h5",
+      "git_blob_sha1": "27622c2a39c9fe6d7e0b4bb8c06ae81d4ee618d9",
+      "size_bytes": 2042467,
+      "filename": "Stafford2009_WT_37C_Temporal_2008-10-16-0.h5",
+      "sha256": "ea94afd0a7b97aabed194237af986ac0daf61b7e81983fc388c2c0ba8a0a4c6e",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Temporal_2008-10-16-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-02-05-2.h5",
+      "git_blob_sha1": "37fd2aafdad0ac34b2a21604c12c7697661fbc0e",
+      "size_bytes": 1388513,
+      "filename": "Stafford2009_WT_37C_Ventral_2008-02-05-2.h5",
+      "sha256": "c9b0828b8f24646e5238a1e59ac9d14f07c64a87520df2f52a175810eeba565b",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-02-05-2.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-10-11-1.h5",
+      "git_blob_sha1": "386457d2ce42e3045d862e4c978ab78164cb8968",
+      "size_bytes": 1836505,
+      "filename": "Stafford2009_WT_37C_Ventral_2008-10-11-1.h5",
+      "sha256": "8e3933ff309015e3b3c8c6b09ad0a8221145ff65b13fdcef3e78f8a8a130df2d",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-10-11-1.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-10-13-0.h5",
+      "git_blob_sha1": "c061e39cb49d3766a09144024fae75443b3c8d55",
+      "size_bytes": 2225570,
+      "filename": "Stafford2009_WT_37C_Ventral_2008-10-13-0.h5",
+      "sha256": "814ec383c9cfe9b5dab7a1297c633158fae01dac87333242c23a07d48a488d76",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-10-13-0.h5"
+    },
+    {
+      "path": "hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-10-16-2.h5",
+      "git_blob_sha1": "a591c39c278c9b10deff64dfbbd0a5fa6b953343",
+      "size_bytes": 2614662,
+      "filename": "Stafford2009_WT_37C_Ventral_2008-10-16-2.h5",
+      "sha256": "082a477f296a2e6cd0cf1e0c5a11197d7422156dc4117d419f820f878089b0e5",
+      "git_blob_verified": true,
+      "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+      "download_url": "https://raw.githubusercontent.com/sje30/waverepo/a1be18b93979fa2861c8e206472b57500bb7fb92/hdf5/Stafford2009/Stafford2009_WT_37C_Ventral_2008-10-16-2.h5"
+    }
+  ]
+}

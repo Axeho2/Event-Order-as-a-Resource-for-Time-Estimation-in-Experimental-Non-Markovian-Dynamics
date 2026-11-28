@@ -1,0 +1,15 @@
+{
+  "format": "NumPy NPZ, allow_pickle=False",
+  "times": "float64 seconds since first observed spike; sorted globally",
+  "frames": "int64 sample offsets since first observed spike; 20 kHz",
+  "labels": "int32 compact unit labels, 0..m-1, mapped by unit_names",
+  "positions": "float64 m x 2 electrode positions in micrometers (multiple sorted units can share a site)",
+  "duration": "float64 last observed minus first observed spike time; usable interval, not acquisition exposure",
+  "record_start": "source first observed timestamp in seconds",
+  "record_stop": "source last observed timestamp in seconds",
+  "summary_duration": "original HDF5 rounded duration, stored separately",
+  "tie_order": "ascending compact label at identical sample; sensitivity analysis should address unresolved ordering",
+  "metadata_json": "string containing record metadata",
+  "boundary_note": "The HDF5 files do not contain acquisition start/stop fields. The author's bundled sjemea/R/hdf5_reader.R construct.s and sjemea/R/litke.R default to the first and last observed spikes. We use that observable usable interval, not an independently known acquisition exposure. summary/duration is a rounded summary, equal to ceil(last_spike-first_spike) in all 29 files. Clock fitting must exclude boundary-adjacent windows.",
+  "original_times_recovery": "times + record_start (exact integer sample origins also stored)"
+}

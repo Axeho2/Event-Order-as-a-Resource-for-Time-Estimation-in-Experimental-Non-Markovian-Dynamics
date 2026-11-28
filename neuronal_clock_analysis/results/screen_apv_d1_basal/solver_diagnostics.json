@@ -1,0 +1,202 @@
+[
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 0,
+    "model": "N",
+    "selected_validation_mse": 0.012562372147913316,
+    "cg_relative_residual_max": 7.949163856970308e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.09032862299323217,
+      0.5944078487262482,
+      3.3608047236712992,
+      31.526978539233735,
+      361.68881524002296
+    ],
+    "constraint_max_abs_error": 3.1086244689504383e-15,
+    "nfeatures_total": 4934,
+    "nfeatures_active": 1243,
+    "ridge": 0.3,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 0,
+    "model": "Sigma",
+    "selected_validation_mse": 0.012848446161395124,
+    "cg_relative_residual_max": 8.463441611968881e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.023546777784921046,
+      0.16326459098786056,
+      1.3069929321244385,
+      14.352548203472262,
+      231.66443287449755
+    ],
+    "constraint_max_abs_error": 9.992007221626409e-16,
+    "nfeatures_total": 5446,
+    "nfeatures_active": 1755,
+    "ridge": 3.0,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 1,
+    "model": "N",
+    "selected_validation_mse": 0.013512109278002976,
+    "cg_relative_residual_max": 9.769778555715712e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.08371712172333964,
+      0.5520842882482736,
+      3.2265056705512762,
+      29.732965255064013,
+      350.6972845063374
+    ],
+    "constraint_max_abs_error": 9.43689570931383e-16,
+    "nfeatures_total": 4934,
+    "nfeatures_active": 1243,
+    "ridge": 0.3,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 1,
+    "model": "Sigma",
+    "selected_validation_mse": 0.014146939091833191,
+    "cg_relative_residual_max": 9.866316361353455e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.022257370843986657,
+      0.1495179685141887,
+      1.258857801222079,
+      13.679956074781655,
+      221.59260724817312
+    ],
+    "constraint_max_abs_error": 1.6209256159527285e-14,
+    "nfeatures_total": 5446,
+    "nfeatures_active": 1755,
+    "ridge": 3.0,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 2,
+    "model": "N",
+    "selected_validation_mse": 0.015311551396759299,
+    "cg_relative_residual_max": 9.120954874138051e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.015671197191349576,
+      0.10163338675207423,
+      1.1337284548127509,
+      12.976255391770588,
+      213.13663475484364
+    ],
+    "constraint_max_abs_error": 4.440892098500626e-15,
+    "nfeatures_total": 4934,
+    "nfeatures_active": 1243,
+    "ridge": 3.0,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 2,
+    "model": "Sigma",
+    "selected_validation_mse": 0.01520758975501268,
+    "cg_relative_residual_max": 9.979383844299125e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.021018967885576414,
+      0.13708037218374833,
+      1.211606889620069,
+      13.466452141199776,
+      223.58190163930777
+    ],
+    "constraint_max_abs_error": 5.773159728050814e-15,
+    "nfeatures_total": 5446,
+    "nfeatures_active": 1755,
+    "ridge": 3.0,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 3,
+    "model": "N",
+    "selected_validation_mse": 0.013171768972651168,
+    "cg_relative_residual_max": 9.318993911755643e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.07736365042632312,
+      0.5073296808067997,
+      3.173978456713182,
+      30.040789199465188,
+      359.4027309913339
+    ],
+    "constraint_max_abs_error": 1.9984014443252818e-15,
+    "nfeatures_total": 4934,
+    "nfeatures_active": 1243,
+    "ridge": 0.3,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 3,
+    "model": "Sigma",
+    "selected_validation_mse": 0.014420525164435094,
+    "cg_relative_residual_max": 9.587396731273798e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.021324011431346625,
+      0.1362272909922126,
+      1.2333535072987407,
+      13.695464164474126,
+      226.90174712096825
+    ],
+    "constraint_max_abs_error": 1.9984014443252818e-15,
+    "nfeatures_total": 5446,
+    "nfeatures_active": 1755,
+    "ridge": 3.0,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 4,
+    "model": "N",
+    "selected_validation_mse": 0.01809208675422506,
+    "cg_relative_residual_max": 8.421282558397369e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.016745263923596616,
+      0.11428954987551615,
+      1.2404767335428883,
+      13.994856221929306,
+      223.22337508068705
+    ],
+    "constraint_max_abs_error": 7.993605777301127e-15,
+    "nfeatures_total": 4934,
+    "nfeatures_active": 1243,
+    "ridge": 3.0,
+    "ntrain": 13803
+  },
+  {
+    "record": "APV_recordings/d1_basal.mat",
+    "fold": 4,
+    "model": "Sigma",
+    "selected_validation_mse": 0.017805123369814897,
+    "cg_relative_residual_max": 9.704303864991173e-07,
+    "constraint_rank": 5,
+    "constraint_eigenvalues": [
+      0.022247214033563716,
+      0.15110285824016115,
+      1.3114916230297564,
+      14.491313969418862,
+      235.19233372260956
+    ],
+    "constraint_max_abs_error": 2.6645352591003757e-15,
+    "nfeatures_total": 5446,
+    "nfeatures_active": 1755,
+    "ridge": 3.0,
+    "ntrain": 13803
+  }
+]
