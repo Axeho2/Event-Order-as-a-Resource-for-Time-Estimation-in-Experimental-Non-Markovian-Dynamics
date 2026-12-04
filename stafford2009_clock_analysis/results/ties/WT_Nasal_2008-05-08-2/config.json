@@ -1,8 +1,0 @@
-{
-  "record_id": "WT_Nasal_2008-05-08-2",
-  "run": "ties",
-  "delta": 0.2,
-  "tie_seed": 20261127,
-  "signature_hash": "6b1f1bc7543c013fdcda72c277729aae34306a9a076351350ce767e3dbfc2913",
-  "models": "original main-analysis held-out models; no refitting"
-}

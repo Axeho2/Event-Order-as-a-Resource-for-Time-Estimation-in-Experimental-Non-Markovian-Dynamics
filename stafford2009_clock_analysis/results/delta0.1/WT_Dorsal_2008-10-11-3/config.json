@@ -1,8 +1,0 @@
-{
-  "record_id": "WT_Dorsal_2008-10-11-3",
-  "run": "delta0.1",
-  "delta": 0.1,
-  "tie_seed": 20261126,
-  "signature_hash": "df996c336cc27e01b8241627471c73a1eae9bf1dbe9dbb316d34dbdf627ce1cf",
-  "models": "original main-analysis held-out models; no refitting"
-}

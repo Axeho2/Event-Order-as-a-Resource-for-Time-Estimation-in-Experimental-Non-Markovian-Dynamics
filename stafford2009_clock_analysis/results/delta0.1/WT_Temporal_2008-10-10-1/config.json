@@ -1,8 +1,0 @@
-{
-  "record_id": "WT_Temporal_2008-10-10-1",
-  "run": "delta0.1",
-  "delta": 0.1,
-  "tie_seed": 20261126,
-  "signature_hash": "a33a8b7c658ce4cdef4b28b3709f33a10406784889199d23effb0d2346231199",
-  "models": "original main-analysis held-out models; no refitting"
-}

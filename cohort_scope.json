@@ -1,0 +1,18 @@
+{
+  "records": 29,
+  "WT": 17,
+  "Beta2KO": 12,
+  "selection": "All 29 records from the original paper; no selection by new recurrence results.",
+  "baseline": "Original saved models, protocol and point/interval estimates retained; baseline clocks are not refit.",
+  "experimental_replication": "Recording files; separate animals/retinas are not established by the provided metadata.",
+  "source_archive": "PRE_complete_01.zip",
+  "repository_commit": "a1be18b93979fa2861c8e206472b57500bb7fb92",
+  "durations_seconds": [
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ]
+}

@@ -1,8 +1,0 @@
-{
-  "record_id": "WT_Ventral_2008-10-16-2",
-  "run": "ties",
-  "delta": 0.2,
-  "tie_seed": 20261127,
-  "signature_hash": "249b6692840be6761db0f4a787c900706da9985b2faeba4d9899239a1c39fd9c",
-  "models": "original main-analysis held-out models; no refitting"
-}

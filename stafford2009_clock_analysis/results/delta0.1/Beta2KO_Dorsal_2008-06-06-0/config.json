@@ -1,8 +1,0 @@
-{
-  "record_id": "Beta2KO_Dorsal_2008-06-06-0",
-  "run": "delta0.1",
-  "delta": 0.1,
-  "tie_seed": 20261126,
-  "signature_hash": "f2b69286704f92bcf9755f3cd479b827d46f5b6756c84fb2efbbd31e1f30a06d",
-  "models": "original main-analysis held-out models; no refitting"
-}

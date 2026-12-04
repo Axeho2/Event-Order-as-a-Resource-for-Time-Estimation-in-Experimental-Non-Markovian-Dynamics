@@ -1,8 +1,0 @@
-{
-  "record_id": "Beta2KO_Nasal_2008-06-28-0",
-  "run": "ties",
-  "delta": 0.2,
-  "tie_seed": 20261127,
-  "signature_hash": "b088c74d8834086753716e6aa6e9137f19560c9ee9cc33dc3a0436d5f7bf8d97",
-  "models": "original main-analysis held-out models; no refitting"
-}

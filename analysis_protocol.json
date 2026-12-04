@@ -1,0 +1,136 @@
+{
+  "purpose": "Complete-cohort recurrence attribution for the 29 Stafford2009 recordings used in the companion PRE manuscript.",
+  "cohort": {
+    "WT": 17,
+    "Beta2KO": 12,
+    "exclude_records_based_on_gain": false
+  },
+  "baseline": "Reuse the original count and complete sequence clocks; reconstruct their predictions on the exact original windows and compare J, variance, slopes, means and confidence intervals before interpreting new models.",
+  "calibration_durations_seconds": [
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "comparison_duration_seconds": 8,
+  "fit": {
+    "count_basis": "Retain the complete original count feature basis in every model.",
+    "splits": "Original five consecutive blocks, test=k, validation=(k+1)%5, training=remaining three blocks.",
+    "ridge_grid": [
+      0.003,
+      0.03,
+      0.3,
+      3,
+      30,
+      300,
+      3000
+    ],
+    "ridge_selection": "Separate equal-duration-weight validation MSE minimization for each model and fold; no test-window loss used to select rho.",
+    "mean_constraints": "The same exact empirical calibration constraints and within-duration variance objective as the original analysis.",
+    "numerics": "Reuse covariance and count-block factorization where algebraically equivalent; validate against the earlier two-record analysis.",
+    "timestamps": "Used only to form and label windows, split data, evaluate slopes, and describe physical intervals after fitting; never supplied to predictors."
+  },
+  "recurrence_models": {
+    "only_recurrence": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "only_recurrence_lags1to8": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "only_recurrence_lag1": [
+      1
+    ],
+    "only_recurrence_lag2": [
+      2
+    ],
+    "only_recurrence_lag4": [
+      4
+    ],
+    "only_recurrence_lag8": [
+      8
+    ],
+    "only_recurrence_lags16to128": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "only_recurrence_lags256to1024": [
+      256,
+      512,
+      1024
+    ],
+    "only_recurrence_lags16to1024": [
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "without_recurrence": "Refit all other 523 original order features; this is not fixed-coefficient deletion."
+  },
+  "run_and_return_models": {
+    "T_q": "Number of homogeneous contiguous q-tuples; sum over maximal same-label runs of max(run length-q+1,0).",
+    "T_q_values": [
+      2,
+      3,
+      5,
+      9
+    ],
+    "I_l": "R_l - T_(l+1): matching endpoints with at least one intervening different label.",
+    "I_l_values": [
+      2,
+      4,
+      8
+    ],
+    "variants": [
+      "count_augmented",
+      "only_homogeneous_runs",
+      "only_interleaved_returns",
+      "combine_homogeneous_runs+interleaved_returns"
+    ],
+    "count_control": "Add exact fixed-count permutation means E[T3|N], E[T5|N], E[T9|N] to both clocks; E[T2|N] already belongs to the original count basis. Refit the augmented count baseline.",
+    "centering": "All order features have exact uniform-permutation expectations at fixed complete counts subtracted."
+  },
+  "randomization_controls": {
+    "seed": 20261204,
+    "run_packets": "Preserve each label's maximal run-length multiset; randomly swap packets, rejecting same-label adjacencies that would merge packets; 20 proposals per packet. This is not a claim of exact independent uniform conditional sampling.",
+    "within16": "Uniformly reorder labels within each successive 16-event chunk; preserve all channel counts in each chunk.",
+    "refitting": "Apply the transformation to training, validation and test windows, then reselect rho and refit the full sequence clock. The count clock is unchanged.",
+    "uniform_shuffle": "Reuse the original full label-randomization comparison as a separate reference."
+  },
+  "uncertainty": {
+    "method": "Original paired time-cluster percentile bootstrap, 120-second groups, 1500 replicates, fixed fitted coefficients.",
+    "interval": "Pointwise 95% confidence intervals within a recording; no simultaneous multiple-comparison or exploratory-feature-selection coverage claimed.",
+    "cohort_summary": "Equal-weight recording-level medians and interquartile ranges; descriptive WT/KO comparisons. Files are not assumed to be independent animals or retinas."
+  },
+  "reporting": {
+    "gain": "eta = (s_sequence/s_count)^2 * V_count/V_sequence.",
+    "variance_reduction": "1 - V_sequence/V_count, reported separately from eta.",
+    "compact_relative_precision": "J_compact/J_full, not (eta_compact-1)/(eta_full-1).",
+    "near_full_and_useful": "Descriptive count of recordings with eta_compact>1 and J_compact>=0.9*J_full; this is not a formal noninferiority test.",
+    "nonadditivity": "Correlated pattern families can substitute for one another; improvements are not unique additive information contributions.",
+    "retention": "Keep all 29 records, all durations, all fitted variants and all rho-validation results, including weak or negative gains."
+  },
+  "canonical_events_included": false,
+  "raw_hdf5_included": true,
+  "event_preparation": "python recover_original.py",
+  "event_storage": "All 29 original raw HDF5 recordings are included. Canonical event NPZ files are omitted to reduce download size and are regenerated from those HDF5 files by recover_original.py without the earlier source archive."
+}
